@@ -2,11 +2,11 @@ name: Daily Rust Fun
 
 on:
   schedule:
-    - cron: '0 2 * * *'        # 每天 UTC 2:00 = 北京时间 10:00
-  workflow_dispatch:            # 保留手动触发，方便调试
+    - cron: '0 2 * * *'
+  workflow_dispatch:
 
 permissions:
-  contents: write               # 必须，否则 push 会 403
+  contents: write
 
 jobs:
   fetch:
@@ -19,7 +19,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-          
+
       - name: Install dependencies
         run: pip install beautifulsoup4
 
@@ -32,4 +32,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: update rust fun daily"
-          file_pattern: "README.md data/*"
+          file_pattern: "README.md data/"
