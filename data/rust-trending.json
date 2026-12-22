@@ -1,101 +1,2285 @@
 {
-  "fetched_at": "2026-12-22 09:59 UTC+08:00",
-  "source": "https://github.com/trending/rust?since=daily",
-  "count": 11,
+  "fetched_at": "2026-12-22 10:17 UTC+08:00",
+  "source": {
+    "trending": "https://github.com/trending/rust?since=daily",
+    "search": "GitHub Search API (language:rust, recent + topic filters)"
+  },
+  "counts": {
+    "new_direction": 54,
+    "mimic_hot": 4,
+    "hot_regular": 9,
+    "total": 67
+  },
   "repos": [
+    {
+      "full_name": "zortos293/XSEmu",
+      "url": "https://github.com/zortos293/XSEmu",
+      "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+      "stars_today": 0,
+      "total_stars": 1692,
+      "forks": 136,
+      "created_at": "2026-11-23T12:57:17Z",
+      "topics": [
+        "compatibility-layer",
+        "d3d12",
+        "dxil",
+        "emulator",
+        "gdk",
+        "hlsl",
+        "rdna2",
+        "rust",
+        "shader-recompiler",
+        "windows",
+        "xbox",
+        "xbox-series"
+      ],
+      "sources": [
+        "search:topic-emulator"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新范式/实验",
+        "游戏/引擎",
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 28,
+      "tier": "new_direction",
+      "fun_score": 300
+    },
+    {
+      "full_name": "garvitsurana271/stambha",
+      "url": "https://github.com/garvitsurana271/stambha",
+      "description": "Run Apple-silicon macOS on your PC: desktops and laptops. NVIDIA and AMD Radeon graphics, Intel built-in graphics experimental, macOS's own Wi-Fi menu, Bluetooth and sound.",
+      "stars_today": 0,
+      "total_stars": 430,
+      "forks": 76,
+      "created_at": "2026-11-22T06:43:09Z",
+      "topics": [
+        "apple-silicon",
+        "arm64",
+        "binary-translation",
+        "emulator",
+        "hackintosh",
+        "laptop",
+        "macos",
+        "metal",
+        "nvidia",
+        "rust",
+        "uefi",
+        "wifi",
+        "x86-64"
+      ],
+      "sources": [
+        "search:topic-emulator"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新范式/实验",
+        "游戏/引擎",
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 29,
+      "tier": "new_direction",
+      "fun_score": 300
+    },
+    {
+      "full_name": "joakimeriksson/fm1-emu",
+      "url": "https://github.com/joakimeriksson/fm1-emu",
+      "description": "Emulator for the M-VAVE FM-1 pocket synth: runs its firmwares unchanged in the browser and natively",
+      "stars_today": 0,
+      "total_stars": 426,
+      "forks": 103,
+      "created_at": "2026-10-12T15:57:42Z",
+      "topics": [
+        "c64",
+        "chiptune",
+        "emulator",
+        "fm-1",
+        "fm-synthesis",
+        "jit",
+        "m-vave",
+        "midi",
+        "reverse-engineering",
+        "rust",
+        "sid",
+        "synthesizer",
+        "web-audio",
+        "webassembly"
+      ],
+      "sources": [
+        "search:topic-emulator"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "创意/音视频",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 70,
+      "tier": "new_direction",
+      "fun_score": 300
+    },
+    {
+      "full_name": "naveenpeng/pyxel-edit",
+      "url": "https://github.com/naveenpeng/pyxel-edit",
+      "description": "Pyxel Edit is a tile-based pixel art editor that lets game artists draw and rearrange tiles in a live map preview as they work.",
+      "stars_today": 0,
+      "total_stars": 393,
+      "forks": 0,
+      "created_at": "2026-12-15T23:02:37Z",
+      "topics": [
+        "haxe",
+        "pyxel-edit-desktop",
+        "game-development",
+        "retro-game",
+        "pyxel-edit-2026",
+        "game-engine",
+        "opengl",
+        "wasm",
+        "pyxel-edit-review",
+        "pyxel",
+        "mit-license",
+        "graphics",
+        "game",
+        "beginner-pyxel-edit",
+        "pyxel-edit-windows",
+        "pyxel-edit-tutorial",
+        "pyxel-edit",
+        "pixel-art",
+        "pico-8",
+        "tic-80"
+      ],
+      "sources": [
+        "search:topic-game",
+        "search:topic-graphics",
+        "search:topic-wasm"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "图形/渲染",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "tier": "new_direction",
+      "fun_score": 300
+    },
+    {
+      "full_name": "woods6205/ren-py-8",
+      "url": "https://github.com/woods6205/ren-py-8",
+      "description": "Ren Py 8 is an open-source visual novel engine that lets writers and developers script branching narrative games with Python and a custom dialogue language.",
+      "stars_today": 0,
+      "total_stars": 389,
+      "forks": 0,
+      "created_at": "2026-12-15T23:09:33Z",
+      "topics": [
+        "beginner-ren-py-8",
+        "ren-py-8-windows-11",
+        "homebrew",
+        "visual-novel",
+        "game-engine",
+        "godot",
+        "opengl",
+        "ren-py-8-course",
+        "playstation-portable",
+        "rendering",
+        "ren-py-8-tutorial",
+        "directx",
+        "game",
+        "graphics",
+        "3d",
+        "ren-py",
+        "ren-py-8-basics",
+        "py-8",
+        "ren-py-8-guide",
+        "gamedev"
+      ],
+      "sources": [
+        "search:topic-game",
+        "search:topic-graphics"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新范式/实验",
+        "游戏/引擎",
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "tier": "new_direction",
+      "fun_score": 300
+    },
+    {
+      "full_name": "Baylel-Games/susuki",
+      "url": "https://github.com/Baylel-Games/susuki",
+      "description": "An agent-friendly game engine for pixel-art games, running on WebGPU. Sprite stacking, in Rust.",
+      "stars_today": 0,
+      "total_stars": 250,
+      "forks": 19,
+      "created_at": "2026-12-13T22:58:24Z",
+      "topics": [
+        "game-engine",
+        "pixel-art",
+        "rust",
+        "sprite-stacking",
+        "wasm",
+        "webgpu",
+        "wgpu"
+      ],
+      "sources": [
+        "search:topic-wasm"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "图形/渲染",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 8,
+      "tier": "new_direction",
+      "fun_score": 300
+    },
+    {
+      "full_name": "brainfish-ai/motion",
+      "url": "https://github.com/brainfish-ai/motion",
+      "description": "A Rust + wgpu 3D engine for AI agents. Build and drive animated, interactive 3D scenes from TypeScript on WebGPU and WebGL2, with physics, Gaussian splats and WebXR.",
+      "stars_today": 0,
+      "total_stars": 32,
+      "forks": 5,
+      "created_at": "2026-11-30T05:54:17Z",
+      "topics": [
+        "3d-engine",
+        "ai-agents",
+        "animation",
+        "controlnet",
+        "creative-coding",
+        "game-engine",
+        "gaussian-splatting",
+        "generative-ai",
+        "llm",
+        "mcp",
+        "motion-graphics",
+        "physics",
+        "rendering",
+        "rust",
+        "typescript",
+        "wasm",
+        "webgl2",
+        "webgpu",
+        "webxr",
+        "wgpu"
+      ],
+      "sources": [
+        "search:topic-creative-coding"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "图形/渲染",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 21,
+      "tier": "new_direction",
+      "fun_score": 300
+    },
+    {
+      "full_name": "OutThisLife/azeroth-survivors-re",
+      "url": "https://github.com/OutThisLife/azeroth-survivors-re",
+      "description": "A survivors roguelite running on a from-scratch World of Warcraft 1.12.1 client engine (Rust + Bevy).",
+      "stars_today": 0,
+      "total_stars": 711,
+      "forks": 274,
+      "created_at": "2026-10-13T03:23:38Z",
+      "topics": [
+        "bevy",
+        "game",
+        "rust",
+        "survivors",
+        "webassembly",
+        "wow"
+      ],
+      "sources": [
+        "search:topic-game"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 69,
+      "tier": "new_direction",
+      "fun_score": 200
+    },
+    {
+      "full_name": "0xtlt/forge",
+      "url": "https://github.com/0xtlt/forge",
+      "description": "Drop-in Rust compiler backend and shared build cache. Zero LLVM. Targets x86-64, AArch64, and WebAssembly.",
+      "stars_today": 0,
+      "total_stars": 655,
+      "forks": 52,
+      "created_at": "2026-11-14T17:57:00Z",
+      "topics": [
+        "build-cache",
+        "cargo",
+        "codegen",
+        "compiler",
+        "rust",
+        "rustc",
+        "webassembly"
+      ],
+      "sources": [
+        "search:topic-compiler"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "编译器/语言",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 37,
+      "tier": "new_direction",
+      "fun_score": 200
+    },
+    {
+      "full_name": "openfugaku/openfugaku-tools",
+      "url": "https://github.com/openfugaku/openfugaku-tools",
+      "description": "Fujifilm camera modification tools. DO NOT FLASH CUSTOM FIRMWARE TO YOUR CAMERA WITHOUT DUAL BOOTING FIRST",
+      "stars_today": 0,
+      "total_stars": 532,
+      "forks": 148,
+      "created_at": "2026-10-15T16:34:15Z",
+      "topics": [
+        "ai-slop",
+        "emulator",
+        "fujifilm",
+        "usb"
+      ],
+      "sources": [
+        "search:topic-emulator"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 67,
+      "tier": "new_direction",
+      "fun_score": 200
+    },
+    {
+      "full_name": "sarika-app/audio-imperia-nucleus-lite",
+      "url": "https://github.com/sarika-app/audio-imperia-nucleus-lite",
+      "description": "Audio Imperia Nucleus Lite; orchestral sample library for the Windows desktop; compact string, brass and woodwind sections, cinematic percussion and hybrid textures. Film and game composers.",
+      "stars_today": 0,
+      "total_stars": 401,
+      "forks": 0,
+      "created_at": "2026-12-15T22:53:35Z",
+      "topics": [
+        "audio",
+        "audio-imperia",
+        "audio-imperia-areia-review",
+        "audio-imperia-decimator-tutorial",
+        "audio-imperia-jaeger-2026",
+        "audio-imperia-nucleus",
+        "audio-imperia-nucleus-2026",
+        "audio-imperia-nucleus-lite",
+        "audio-imperia-nucleus-review",
+        "audio-imperia-nucleus-tutorial",
+        "audio-processing",
+        "imperia-nucleus",
+        "mac",
+        "midi",
+        "music",
+        "nucleus-lite",
+        "pytorch",
+        "sampler",
+        "speech",
+        "vst"
+      ],
+      "sources": [
+        "search:topic-audio"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "tier": "new_direction",
+      "fun_score": 200
+    },
+    {
+      "full_name": "Hill-rain8674/pixel-fx-designer",
+      "url": "https://github.com/Hill-rain8674/pixel-fx-designer",
+      "description": "Pixel Fx Designer; node-based pixel shader editor for the Windows desktop; live shader previews, layered effect graphs and exportable sprite frames. Game artists and indie developers.",
+      "stars_today": 0,
+      "total_stars": 392,
+      "forks": 0,
+      "created_at": "2026-12-15T22:30:33Z",
+      "topics": [
+        "android",
+        "animation",
+        "beginner-pixel-fx-designer",
+        "draw",
+        "fx-designer",
+        "graphics",
+        "linux",
+        "pixel",
+        "pixel-art",
+        "pixel-fx",
+        "pixel-fx-designer",
+        "pixel-fx-designer-2026",
+        "pixel-fx-designer-basics",
+        "pixel-fx-designer-desktop",
+        "pixel-fx-designer-pc",
+        "pixel-fx-designer-review",
+        "pixel-fx-designer-tutorial",
+        "pixel-fx-designer-windows",
+        "sprites",
+        "vfx"
+      ],
+      "sources": [
+        "search:topic-graphics"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "tier": "new_direction",
+      "fun_score": 200
+    },
+    {
+      "full_name": "Xuealexander/graphicsgale",
+      "url": "https://github.com/Xuealexander/graphicsgale",
+      "description": "GraphicsGale is a pixel art and sprite animation editor for Windows. Includes onion skinning, palette editing, and frame-by-frame animation tools.",
+      "stars_today": 0,
+      "total_stars": 390,
+      "forks": 0,
+      "created_at": "2026-12-15T22:35:11Z",
+      "topics": [
+        "animation",
+        "drawing",
+        "example",
+        "gif",
+        "graphics",
+        "graphicsgale",
+        "graphicsgale-alternatives",
+        "graphicsgale-comparison",
+        "graphicsgale-demo",
+        "graphicsgale-desktop",
+        "graphicsgale-ehancements",
+        "graphicsgale-installation-guide",
+        "graphicsgale-pc",
+        "graphicsgale-review",
+        "graphicsgale-tutorial",
+        "graphicsgale-windows",
+        "graphicsgale-windows-11",
+        "pixel-art",
+        "spritesheet",
+        "translation"
+      ],
+      "sources": [
+        "search:topic-graphics"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "tier": "new_direction",
+      "fun_score": 200
+    },
+    {
+      "full_name": "abigailpetrov2003/iar-embedded-workbench",
+      "url": "https://github.com/abigailpetrov2003/iar-embedded-workbench",
+      "description": "Iar Embedded Workbench is a compiler and debugger toolchain that builds and tests firmware for microcontrollers from a single IDE.",
+      "stars_today": 0,
+      "total_stars": 189,
+      "forks": 0,
+      "created_at": "2026-12-13T04:51:36Z",
+      "topics": [
+        "embedded",
+        "embedded-workbench",
+        "iar",
+        "iar-embedded-workbench",
+        "iar-embedded-workbench-demo",
+        "iar-embedded-workbench-desktop",
+        "iar-embedded-workbench-install",
+        "iar-embedded-workbench-pc",
+        "iar-embedded-workbench-plugin",
+        "iar-embedded-workbench-portable",
+        "iar-embedded-workbench-pro",
+        "iar-embedded-workbench-review",
+        "iar-embedded-workbench-setup",
+        "iar-embedded-workbench-tutorial",
+        "iar-embedded-workbench-windows",
+        "iar-embedded-workbench-windows-11",
+        "linux",
+        "windows",
+        "workbench",
+        "workflow"
+      ],
+      "sources": [
+        "search:topic-embedded"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "编译器/语言",
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 8,
+      "tier": "new_direction",
+      "fun_score": 200
+    },
+    {
+      "full_name": "artemtsitronov/glacex",
+      "url": "https://github.com/artemtsitronov/glacex",
+      "description": "A Rust GUI library, GPU SDF-rendered, built from scratch. Immediate-mode with retained state.",
+      "stars_today": 0,
+      "total_stars": 154,
+      "forks": 8,
+      "created_at": "2026-08-29T08:08:00Z",
+      "topics": [
+        "accessibility",
+        "cargo",
+        "gpu",
+        "gpu-ui",
+        "graphics",
+        "gui",
+        "immediate-mode",
+        "library",
+        "rust",
+        "rust-gui",
+        "sdf",
+        "ui",
+        "wgpu",
+        "winit"
+      ],
+      "sources": [
+        "search:topic-graphics"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新范式/实验",
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 114,
+      "tier": "new_direction",
+      "fun_score": 200
+    },
+    {
+      "full_name": "ybouane/flashraw",
+      "url": "https://github.com/ybouane/flashraw",
+      "description": "Fast, memory-safe camera RAW decoder in Rust: ~40 formats, SIMD, GPU, WebAssembly, ICC colour management. CLI, C, C++, Python and JavaScript bindings.",
+      "stars_today": 0,
+      "total_stars": 145,
+      "forks": 9,
+      "created_at": "2026-10-02T18:33:40Z",
+      "topics": [
+        "camera-raw",
+        "decoder",
+        "dng",
+        "image-processing",
+        "photography",
+        "python",
+        "raw",
+        "raw-images",
+        "rust",
+        "simd",
+        "wasm",
+        "webassembly",
+        "webgpu"
+      ],
+      "sources": [
+        "search:topic-wasm"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "图形/渲染",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 80,
+      "tier": "new_direction",
+      "fun_score": 200
+    },
+    {
+      "full_name": "opencodepers/Stream",
+      "url": "https://github.com/opencodepers/Stream",
+      "description": "Stream: a free, open-source Houdini-style procedural 3D editor in Rust. Node graphs, simulation, VEX-style scripting and USD.",
+      "stars_today": 0,
+      "total_stars": 16,
+      "forks": 1,
+      "created_at": "2026-12-05T17:00:42Z",
+      "topics": [
+        "3d",
+        "desktop-app",
+        "egui",
+        "graphics",
+        "modeling",
+        "procedural",
+        "rust",
+        "sop",
+        "wgpu"
+      ],
+      "sources": [
+        "search:topic-graphics"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "图形/渲染",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 16,
+      "tier": "new_direction",
+      "fun_score": 200
+    },
+    {
+      "full_name": "bradbrok/destruct-o-vision",
+      "url": "https://github.com/bradbrok/destruct-o-vision",
+      "description": "A modular video synthesizer that emulates analog video: patch oscillators, VCRs and CRTs like VCV Rack. Rust + wgpu, with community WGSL modules and SVG panels.",
+      "stars_today": 0,
+      "total_stars": 12,
+      "forks": 1,
+      "created_at": "2026-10-21T23:58:22Z",
+      "topics": [
+        "analog-video",
+        "creative-coding",
+        "crt",
+        "glitch-art",
+        "modular-synthesizer",
+        "rust",
+        "vhs",
+        "video-synthesis",
+        "wgpu",
+        "wgsl"
+      ],
+      "sources": [
+        "search:topic-creative-coding"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "图形/渲染",
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 61,
+      "tier": "new_direction",
+      "fun_score": 200
+    },
+    {
+      "full_name": "storytold/photocraft",
+      "url": "https://github.com/storytold/photocraft",
+      "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+      "stars_today": 0,
+      "total_stars": 85432,
+      "forks": 14807,
+      "created_at": "2026-09-30T13:37:48Z",
+      "topics": [
+        "art",
+        "image-editing",
+        "image-editing-software",
+        "image-editor",
+        "images",
+        "photo-editing",
+        "rust"
+      ],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新范式/实验"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 82,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars_today": 0,
+      "total_stars": 31182,
+      "forks": 1034,
+      "created_at": "2026-10-12T12:11:07Z",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新奇交互/桌面"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 70,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "stars_today": 0,
+      "total_stars": 26356,
+      "forks": 2165,
+      "created_at": "2026-10-29T01:25:19Z",
+      "topics": [
+        "bittorrent-client",
+        "debrid",
+        "download-accelerator",
+        "download-manager",
+        "downloadmanager",
+        "egui",
+        "file-downloader",
+        "gallery-dl",
+        "idm",
+        "idm-alternative",
+        "internet-download-manager",
+        "m3u8-downloader",
+        "magnet",
+        "playlist-downloader",
+        "real-debrid",
+        "rust",
+        "torrent-client",
+        "video-downloader",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新范式/实验"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 54,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "storytold/pdfcraft",
+      "url": "https://github.com/storytold/pdfcraft",
+      "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+      "stars_today": 0,
+      "total_stars": 24169,
+      "forks": 8158,
+      "created_at": "2026-09-30T13:39:37Z",
+      "topics": [
+        "document-processing",
+        "documents",
+        "pdf",
+        "pdf-generation",
+        "pdf-processing",
+        "pdf-tools",
+        "pdf-viewer",
+        "rust"
+      ],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新范式/实验"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 82,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "Koimsurai/Arke",
+      "url": "https://github.com/Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars_today": 0,
+      "total_stars": 22991,
+      "forks": 918,
+      "created_at": "2026-11-08T17:57:47Z",
+      "topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新奇交互/桌面"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 43,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "tangency-labs/solidcraft",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
+      "stars_today": 0,
+      "total_stars": 22491,
+      "forks": 3286,
+      "created_at": "2026-10-07T18:57:48Z",
+      "topics": [
+        "3d-modeling",
+        "brep",
+        "cad",
+        "egui",
+        "mcp",
+        "parametric-cad",
+        "rust",
+        "step",
+        "wasm"
+      ],
+      "sources": [
+        "search:topic-wasm"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 75,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "crmne/spotifast",
+      "url": "https://github.com/crmne/spotifast",
+      "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
+      "stars_today": 0,
+      "total_stars": 12401,
+      "forks": 815,
+      "created_at": "2026-08-27T12:46:32Z",
+      "topics": [
+        "audio",
+        "cross-platform",
+        "desktop-app",
+        "egui",
+        "gui",
+        "librespot",
+        "linux",
+        "macos",
+        "mpris",
+        "music",
+        "music-player",
+        "rust",
+        "spotify",
+        "spotify-client",
+        "spotify-connect",
+        "windows"
+      ],
+      "sources": [
+        "search:topic-audio"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 116,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "indexable-inc/blaze",
+      "url": "https://github.com/indexable-inc/blaze",
+      "description": "Incremental rust builds up to 92x faster than cargo/rustc. Backed by Y Combinator (F26).",
+      "stars_today": 0,
+      "total_stars": 3449,
+      "forks": 133,
+      "created_at": "2026-10-19T23:31:09Z",
+      "topics": [
+        "cargo",
+        "compiler",
+        "developer-tools",
+        "hot-reload",
+        "incremental-compilation",
+        "jit",
+        "live-coding",
+        "rust"
+      ],
+      "sources": [
+        "search:topic-compiler"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "编译器/语言"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 63,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "stars_today": 0,
+      "total_stars": 3041,
+      "forks": 66,
+      "created_at": "2026-11-26T17:00:03Z",
+      "topics": [
+        "cli",
+        "downloader",
+        "file-transfer",
+        "mtproto",
+        "ratatui",
+        "resumable-download",
+        "rust",
+        "tdl",
+        "telegram",
+        "telegram-downloader",
+        "telegram-export",
+        "telegram-uploader",
+        "tui",
+        "uploader"
+      ],
+      "sources": [
+        "search:topic-tui"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "终端/TUI"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 25,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "UCSLabs/mailcraft",
+      "url": "https://github.com/UCSLabs/mailcraft",
+      "description": "MailCraft: an open-source, clean-room mail, calendar and contacts program in pure Rust, for Microsoft 365, Outlook.com and IMAP. Public beta.",
+      "stars_today": 0,
+      "total_stars": 1247,
+      "forks": 334,
+      "created_at": "2026-10-12T21:30:57Z",
+      "topics": [
+        "calendar",
+        "egui",
+        "email-client",
+        "imap",
+        "mcp",
+        "microsoft-graph",
+        "outlook",
+        "rust",
+        "smtp",
+        "wasm"
+      ],
+      "sources": [
+        "search:topic-wasm"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 70,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "mizorewww/gdirect",
+      "url": "https://github.com/mizorewww/gdirect",
+      "description": "Direct, resumable Google Drive terminal browser, desktop client, and rclone mount without a transfer proxy.",
+      "stars_today": 0,
+      "total_stars": 867,
+      "forks": 70,
+      "created_at": "2026-10-25T05:52:22Z",
+      "topics": [
+        "aria2",
+        "downloader",
+        "google-drive",
+        "rclone",
+        "rust",
+        "tui"
+      ],
+      "sources": [
+        "search:topic-tui"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "终端/TUI"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 57,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "can1357/pon",
+      "url": "https://github.com/can1357/pon",
+      "description": "Python 3.14, compiled to metal — JIT & AoT native compiler and runtime in Rust. Cranelift backend, ruff parser, Green Tea GC, byte-exact differential testing against CPython.",
+      "stars_today": 0,
+      "total_stars": 586,
+      "forks": 21,
+      "created_at": "2026-07-02T16:44:07Z",
+      "topics": [
+        "aot",
+        "compiler",
+        "cranelift",
+        "garbage-collector",
+        "jit",
+        "python",
+        "python3",
+        "runtime",
+        "rust"
+      ],
+      "sources": [
+        "search:topic-compiler"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "编译器/语言"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 172,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "qu8n/mddog",
+      "url": "https://github.com/qu8n/mddog",
+      "description": "Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math",
+      "stars_today": 0,
+      "total_stars": 580,
+      "forks": 28,
+      "created_at": "2026-10-24T19:14:31Z",
+      "topics": [
+        "cli",
+        "herdr-app",
+        "herdr-core",
+        "markdown",
+        "markdown-viewer",
+        "rex",
+        "tui"
+      ],
+      "sources": [
+        "search:topic-tui"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "终端/TUI"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 58,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "dsmurrell/onkey",
+      "url": "https://github.com/dsmurrell/onkey",
+      "description": "Learn to sing the songs you love. A free, open-source singing trainer for Mac that listens to the music you play.",
+      "stars_today": 0,
+      "total_stars": 463,
+      "forks": 34,
+      "created_at": "2026-10-18T22:33:23Z",
+      "topics": [
+        "apple-silicon",
+        "audio",
+        "macos",
+        "music",
+        "nextjs",
+        "onnx",
+        "pitch-detection",
+        "rust",
+        "singing",
+        "tauri",
+        "vocal-training"
+      ],
+      "sources": [
+        "search:topic-audio"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 64,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "wie-project/kakehashi",
+      "url": "https://github.com/wie-project/kakehashi",
+      "description": "Userspace macOS translation layer for Linux ARM64",
+      "stars_today": 0,
+      "total_stars": 453,
+      "forks": 11,
+      "created_at": "2026-07-24T17:03:42Z",
+      "topics": [
+        "darling",
+        "emulator",
+        "hypercall",
+        "linux",
+        "macho",
+        "macos",
+        "rust",
+        "syscall"
+      ],
+      "sources": [
+        "search:topic-emulator"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 150,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "jordond/dfdu",
+      "url": "https://github.com/jordond/dfdu",
+      "description": "A fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations.",
+      "stars_today": 0,
+      "total_stars": 410,
+      "forks": 13,
+      "created_at": "2026-10-26T16:59:19Z",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "disk-cleanup",
+        "disk-space",
+        "disk-usage",
+        "du",
+        "duplicate-files",
+        "file-manager",
+        "linux",
+        "macos",
+        "ncdu",
+        "rust",
+        "rust-cli",
+        "ssh",
+        "storage-analyzer",
+        "terminal",
+        "treemap",
+        "tui",
+        "windows"
+      ],
+      "sources": [
+        "search:topic-tui"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "终端/TUI"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 56,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "arkadyteam/tracktion-hyperion",
+      "url": "https://github.com/arkadyteam/tracktion-hyperion",
+      "description": "Tracktion Hyperion is a polyspectral synthesizer plugin for Windows DAWs. Includes spectral resynthesis, additive waveform editing and multi-layer modulation routing.",
+      "stars_today": 0,
+      "total_stars": 399,
+      "forks": 0,
+      "created_at": "2026-12-15T22:53:08Z",
+      "topics": [
+        "audio",
+        "beginner-biotek-2",
+        "daw",
+        "juce",
+        "midi",
+        "piano-roll",
+        "sound-design",
+        "tracktion",
+        "tracktion-biotek-2-tutorial",
+        "tracktion-dawesome-novum-windows-11",
+        "tracktion-music-production-pc-install",
+        "tracktion-novum-review",
+        "tracktion-novum-tutorial",
+        "tracktion-novum-vst3",
+        "tracktion-outersect-2026",
+        "tracktion-waveform",
+        "vst",
+        "vst3",
+        "windows",
+        "windows-11"
+      ],
+      "sources": [
+        "search:topic-audio"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "tc3lik/tracktion-biotek-3",
+      "url": "https://github.com/tc3lik/tracktion-biotek-3",
+      "description": "Tracktion Biotek 3 is a software synthesizer that combines sample playback with subtractive and FM synthesis for sound design.",
+      "stars_today": 0,
+      "total_stars": 399,
+      "forks": 0,
+      "created_at": "2026-12-15T23:18:38Z",
+      "topics": [
+        "audio",
+        "beginner-biotek-2",
+        "biotek-3",
+        "daw",
+        "juce",
+        "midi",
+        "piano-roll",
+        "sound-design",
+        "tracktion",
+        "tracktion-biotek-2-tutorial",
+        "tracktion-biotek-3-pro",
+        "tracktion-biotek-3-windows-11",
+        "tracktion-music-production-pc-install",
+        "tracktion-novum-review",
+        "tracktion-novum-tutorial",
+        "tracktion-outersect-2026",
+        "tracktion-waveform",
+        "vst",
+        "vst3",
+        "windows-11"
+      ],
+      "sources": [
+        "search:topic-audio"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "best-deep-sand-402/topaz-gigapixel-ai-7",
+      "url": "https://github.com/best-deep-sand-402/topaz-gigapixel-ai-7",
+      "description": "Topaz Gigapixel AI 7 is Topaz Labs' image upscaling software for Windows, rebuilding low-resolution photos at higher pixel counts with detail recovery and batch processing.",
+      "stars_today": 0,
+      "total_stars": 398,
+      "forks": 0,
+      "created_at": "2026-12-15T22:27:59Z",
+      "topics": [
+        "developer-tools",
+        "emulator",
+        "gigapixel-images",
+        "image",
+        "image-upscaling",
+        "photo-enhancement",
+        "setup-topaz-gigapixel",
+        "topaz",
+        "topaz-gigapixel",
+        "topaz-gigapixel-ai-7",
+        "topaz-gigapixel-ai-7-desktop",
+        "topaz-gigapixel-ai-7-pc",
+        "topaz-gigapixel-ai-7-pro",
+        "topaz-gigapixel-ai-7-review",
+        "topaz-gigapixel-ai-7-tutorial",
+        "topaz-gigapixel-ai-7-windows",
+        "topaz-gigapixel-ai-7-windows-11",
+        "topaz-gigapixel-guide",
+        "topaz-install",
+        "windows-11"
+      ],
+      "sources": [
+        "search:topic-emulator"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "mishrarashid2000/sgo-mistika-boutique",
+      "url": "https://github.com/mishrarashid2000/sgo-mistika-boutique",
+      "description": "Sgo Mistika Boutique is a color grading and finishing suite for post-production on Windows. Covers node-based grading, HDR mastering, and timeline conform, all in one app.",
+      "stars_today": 0,
+      "total_stars": 398,
+      "forks": 0,
+      "created_at": "2026-12-15T22:08:21Z",
+      "topics": [
+        "audio",
+        "audio-plugin",
+        "filmlight-desktop",
+        "install-guide",
+        "mistika-boutique",
+        "mistika-setup",
+        "mocker-api",
+        "music-production",
+        "server",
+        "setup",
+        "sgo",
+        "sgo-mistika-boutique",
+        "sgo-mistika-boutique-pro",
+        "sgo-mistika-boutique-review",
+        "sgo-mistika-boutique-tutorial",
+        "sgo-mistika-boutique-windows",
+        "ssr",
+        "update",
+        "vst",
+        "windows-11"
+      ],
+      "sources": [
+        "search:topic-audio"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "richardyildirim/rpg-maker-unite",
+      "url": "https://github.com/richardyildirim/rpg-maker-unite",
+      "description": "For RPG designers building tile-based games, Rpg Maker Unite is the Windows editor that assembles maps, events, and battles into a playable role-playing game.",
+      "stars_today": 0,
+      "total_stars": 393,
+      "forks": 0,
+      "created_at": "2026-12-15T22:51:57Z",
+      "topics": [
+        "beginner-rpg-maker-unite",
+        "dart",
+        "decrypt-files",
+        "game",
+        "game-2d",
+        "game-development",
+        "gamedev",
+        "maker-unite",
+        "personal-project",
+        "role-playing-game",
+        "rpg",
+        "rpg-game",
+        "rpg-maker",
+        "rpg-maker-mv",
+        "rpg-maker-unite",
+        "rpg-maker-unite-2026",
+        "rpg-maker-unite-desktop",
+        "rpg-maker-unite-review",
+        "rpg-maker-unite-setup-windows",
+        "rpg-maker-unite-tutorial"
+      ],
+      "sources": [
+        "search:topic-game"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "Zeynepm696/terragen-4-creative",
+      "url": "https://github.com/Zeynepm696/terragen-4-creative",
+      "description": "Terragen 4 Creative; procedural landscape and atmosphere rendering for the Windows desktop; terrain displacement, cloud layers and path-traced lighting. Environment artists and VFX studios.",
+      "stars_today": 0,
+      "total_stars": 392,
+      "forks": 0,
+      "created_at": "2026-12-15T23:19:56Z",
+      "topics": [
+        "3d",
+        "beginner-creative-4",
+        "bootstrap-4",
+        "creative",
+        "creative-coding",
+        "design",
+        "freebie",
+        "planetside-terragen-cad",
+        "planetside-terragen-mesher",
+        "planetside-terragen-rendering",
+        "planetside-terragen-tutorial",
+        "portable",
+        "processing",
+        "rendering",
+        "terragen",
+        "terragen-4-creative-desktop",
+        "terragen-4-creative-pc",
+        "terragen-4-installer",
+        "terragen-4-setup",
+        "uikit"
+      ],
+      "sources": [
+        "search:topic-creative-coding"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "Blu3Plus87/godot-4-4",
+      "url": "https://github.com/Blu3Plus87/godot-4-4",
+      "description": "Godot 4 4 is a free open source game engine for 2D and 3D projects, giving developers a scene based editor and node system to build and export games.",
+      "stars_today": 0,
+      "total_stars": 390,
+      "forks": 0,
+      "created_at": "2026-12-15T22:33:24Z",
+      "topics": [
+        "addon",
+        "game",
+        "game-development",
+        "gdscript",
+        "godot",
+        "godot-4-4",
+        "godot-4-4-tutorial",
+        "godot-4-6",
+        "godot-4-rpg-tutorial",
+        "godot-engine",
+        "godot-game",
+        "godot-plugin",
+        "godot-tutorial",
+        "jit",
+        "modding",
+        "mpv",
+        "sandbox",
+        "tools",
+        "ugc",
+        "windows"
+      ],
+      "sources": [
+        "search:topic-game"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "Teresav74/lumberyard",
+      "url": "https://github.com/Teresav74/lumberyard",
+      "description": "For game developers building 3D titles, Lumberyard is the Windows engine that provides a full toolset for world building, scripting, and asset pipelines.",
+      "stars_today": 0,
+      "total_stars": 389,
+      "forks": 0,
+      "created_at": "2026-12-15T22:18:05Z",
+      "topics": [
+        "amazon-lumberyard-features",
+        "amazon-lumberyard-gem",
+        "bistro",
+        "flexmatch",
+        "game",
+        "game-dev",
+        "game-development",
+        "game-engine",
+        "game-engine-3d",
+        "game-programming-language",
+        "lua",
+        "lumberyard",
+        "lumberyard-comparison",
+        "lumberyard-desktop",
+        "lumberyard-portable",
+        "lumberyard-review",
+        "lumberyard-tutorial",
+        "lumberyard-ultimate",
+        "project",
+        "sqlite3"
+      ],
+      "sources": [
+        "search:topic-game"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "pgrundev/pgterm",
+      "url": "https://github.com/pgrundev/pgterm",
+      "description": "Modern Postgres Terminal",
+      "stars_today": 0,
+      "total_stars": 376,
+      "forks": 17,
+      "created_at": "2026-08-27T15:48:53Z",
+      "topics": [
+        "postgres",
+        "postgresql",
+        "postgresql-database",
+        "terminal",
+        "tui"
+      ],
+      "sources": [
+        "search:topic-tui"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "终端/TUI"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 116,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "vx-lang/Vx",
+      "url": "https://github.com/vx-lang/Vx",
+      "description": "Vx: one language, every chip.",
+      "stars_today": 0,
+      "total_stars": 334,
+      "forks": 49,
+      "created_at": "2026-09-09T04:05:21Z",
+      "topics": [
+        "compiler",
+        "heterogeneous-computing",
+        "llvm",
+        "mlir",
+        "programming-language",
+        "rust-lang",
+        "systems-programming"
+      ],
+      "sources": [
+        "search:topic-compiler"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "编译器/语言"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 103,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "nilres/OpenECraft",
+      "url": "https://github.com/nilres/OpenECraft",
+      "description": "Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web",
+      "stars_today": 0,
+      "total_stars": 229,
+      "forks": 49,
+      "created_at": "2026-10-19T18:37:34Z",
+      "topics": [
+        "3d",
+        "cad",
+        "cae",
+        "control-panel",
+        "ecad",
+        "egui",
+        "electrical-cad",
+        "electrical-engineering",
+        "eplan",
+        "iec-60617",
+        "industrial-automation",
+        "mcp",
+        "mcp-server",
+        "panel-layout",
+        "plc",
+        "rust",
+        "schematic",
+        "schematic-editor",
+        "wasm",
+        "wiring-diagram"
+      ],
+      "sources": [
+        "search:topic-wasm"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 63,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "foxcraftproxy08/touchdesigner",
+      "url": "https://github.com/foxcraftproxy08/touchdesigner",
+      "description": "For interactive artists and VJs, TouchDesigner is the node-based visual development platform that builds realtime generative graphics and connects to live media sources.",
+      "stars_today": 0,
+      "total_stars": 191,
+      "forks": 0,
+      "created_at": "2026-12-13T14:13:32Z",
+      "topics": [
+        "animation",
+        "creative-coding",
+        "rendering",
+        "shaders",
+        "touchdesigner",
+        "touchdesigner-alternative",
+        "touchdesigner-blog",
+        "touchdesigner-comparison",
+        "touchdesigner-components",
+        "touchdesigner-desktop",
+        "touchdesigner-mcp",
+        "touchdesigner-pc",
+        "touchdesigner-plugin",
+        "touchdesigner-portable",
+        "touchdesigner-pro",
+        "touchdesigner-review",
+        "touchdesigner-tool",
+        "touchdesigner-tutorial",
+        "touchdesigner-windows",
+        "touchdesigner-workshop"
+      ],
+      "sources": [
+        "search:topic-creative-coding"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 8,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "Agarwal60/stm32cubeide",
+      "url": "https://github.com/Agarwal60/stm32cubeide",
+      "description": "Configures and debugs STM32 firmware with HAL libraries and peripheral setup in the Windows IDE Stm32Cubeide.",
+      "stars_today": 0,
+      "total_stars": 190,
+      "forks": 0,
+      "created_at": "2026-12-13T14:08:49Z",
+      "topics": [
+        "embedded",
+        "stm32",
+        "stm32-hal",
+        "stm32cube",
+        "stm32cubeide",
+        "stm32cubeide-comparison",
+        "stm32cubeide-complete",
+        "stm32cubeide-demo",
+        "stm32cubeide-desktop",
+        "stm32cubeide-latest",
+        "stm32cubeide-pc",
+        "stm32cubeide-portable",
+        "stm32cubeide-premium",
+        "stm32cubeide-pro",
+        "stm32cubeide-review",
+        "stm32cubeide-tutorial",
+        "stm32cubeide-ultimate",
+        "stm32cubeide-update",
+        "stm32cubeide-windows",
+        "stm32cubeide-windows-11"
+      ],
+      "sources": [
+        "search:topic-embedded"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 8,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "Geraldarora/segger-embedded-studio",
+      "url": "https://github.com/Geraldarora/segger-embedded-studio",
+      "description": "Segger Embedded Studio is a C/C++ IDE for ARM and RISC-V microcontrollers that handles debugging and project builds for embedded firmware.",
+      "stars_today": 0,
+      "total_stars": 189,
+      "forks": 0,
+      "created_at": "2026-12-13T02:25:31Z",
+      "topics": [
+        "beginner-segger-embedded",
+        "embedded",
+        "embedded-studio",
+        "embedded-systems",
+        "segger",
+        "segger-embedded",
+        "segger-embedded-desktop",
+        "segger-embedded-pc",
+        "segger-embedded-review",
+        "segger-embedded-studio",
+        "segger-embedded-studio-demo",
+        "segger-embedded-studio-desktop",
+        "segger-embedded-studio-pc",
+        "segger-embedded-studio-portable",
+        "segger-embedded-studio-review",
+        "segger-embedded-studio-tutorial",
+        "segger-embedded-studio-windows",
+        "segger-embedded-studio-windows-11",
+        "segger-embedded-tutorial",
+        "segger-j-link-tutorial"
+      ],
+      "sources": [
+        "search:topic-embedded"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 8,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "Hub3lov/synopsys-ic-compiler-ii",
+      "url": "https://github.com/Hub3lov/synopsys-ic-compiler-ii",
+      "description": "Synopsys IC Compiler II is Synopsys's physical design and implementation platform for Windows-based chip design teams, with place-and-route and signoff-driven optimization.",
+      "stars_today": 0,
+      "total_stars": 188,
+      "forks": 0,
+      "created_at": "2026-12-13T02:48:19Z",
+      "topics": [
+        "compiler",
+        "compiler-ii",
+        "developer-productivity",
+        "ic-compiler",
+        "ide",
+        "programming",
+        "synopsys",
+        "synopsys-ic",
+        "synopsys-ic-compiler-ii",
+        "synopsys-ic-compiler-ii-beginner-guide",
+        "synopsys-ic-compiler-ii-demo",
+        "synopsys-ic-compiler-ii-desktop",
+        "synopsys-ic-compiler-ii-for-beginners",
+        "synopsys-ic-compiler-ii-pc",
+        "synopsys-ic-compiler-ii-portable",
+        "synopsys-ic-compiler-ii-pro",
+        "synopsys-ic-compiler-ii-review",
+        "synopsys-ic-compiler-ii-tutorial",
+        "synopsys-ic-compiler-ii-windows",
+        "synopsys-ic-compiler-ii-windows-11"
+      ],
+      "sources": [
+        "search:topic-compiler"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "编译器/语言"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 8,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "expo/ibex",
+      "url": "https://github.com/expo/ibex",
+      "description": "JIT-less TypeScript VM where Rust and TypeScript share data directly. Fast. Petite. CapSec.",
+      "stars_today": 0,
+      "total_stars": 174,
+      "forks": 10,
+      "created_at": "2026-12-02T08:13:48Z",
+      "topics": [
+        "capsec",
+        "embedded",
+        "javascript",
+        "js",
+        "rust",
+        "ts",
+        "typescript",
+        "vm"
+      ],
+      "sources": [
+        "search:topic-embedded"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 19,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "The-Istasha/memguard-rs",
+      "url": "https://github.com/The-Istasha/memguard-rs",
+      "description": "Secure memory handling primitives for Rust — zeroization on drop, mlock-protected regions, constant-time comparison, and compile-time enforced memory safety boundaries",
+      "stars_today": 0,
+      "total_stars": 123,
+      "forks": 2,
+      "created_at": "2026-07-13T21:08:48Z",
+      "topics": [
+        "constant-time",
+        "crypto",
+        "cryptography",
+        "embedded",
+        "memory-management",
+        "memory-safety",
+        "mlock",
+        "no-std",
+        "rust",
+        "secret",
+        "secure-memory",
+        "security",
+        "side-channel",
+        "zeroize"
+      ],
+      "sources": [
+        "search:topic-embedded"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 161,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "Ali-Marandi/RustTextAdventure",
+      "url": "https://github.com/Ali-Marandi/RustTextAdventure",
+      "description": "A professional and creative text-based adventure game in Rust, showcasing memory safety and idiomatic patterns.",
+      "stars_today": 0,
+      "total_stars": 112,
+      "forks": 0,
+      "created_at": "2026-07-31T19:09:09Z",
+      "topics": [
+        "cli-game",
+        "creative-coding",
+        "game-development",
+        "interactive-fiction",
+        "open-source-game",
+        "rust",
+        "rustlang",
+        "systems-programming",
+        "text-adventure"
+      ],
+      "sources": [
+        "search:topic-creative-coding"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 143,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "georgewoodall82/lv-studio",
+      "url": "https://github.com/georgewoodall82/lv-studio",
+      "description": "Visual UI designer for LVGL 9 in Rust: real-LVGL preview, C export for LVGL 9.0-9.6, MCP server for AI agents",
+      "stars_today": 0,
+      "total_stars": 87,
+      "forks": 3,
+      "created_at": "2026-12-06T18:18:58Z",
+      "topics": [
+        "egui",
+        "embedded",
+        "gui",
+        "lvgl",
+        "mcp",
+        "rust",
+        "ui-designer"
+      ],
+      "sources": [
+        "search:topic-embedded"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 15,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
+    {
+      "full_name": "alexanderalber/penumbra",
+      "url": "https://github.com/alexanderalber/penumbra",
+      "description": "Open-source TouchDesigner alternative in Rust: node-based live visuals, projection mapping onto real objects, camera and blob tracking, sound/DMX/OSC. Scriptable by AI agents over MCP.",
+      "stars_today": 0,
+      "total_stars": 30,
+      "forks": 2,
+      "created_at": "2026-10-12T13:05:20Z",
+      "topics": [
+        "blob-tracking",
+        "creative-coding",
+        "dmx",
+        "egui",
+        "generative-art",
+        "installation-art",
+        "live-visuals",
+        "mcp",
+        "node-editor",
+        "osc",
+        "projection-mapping",
+        "real-time-graphics",
+        "rust",
+        "structured-light",
+        "touchdesigner",
+        "touchdesigner-alternative",
+        "visual-programming",
+        "vj",
+        "vjing",
+        "wgpu"
+      ],
+      "sources": [
+        "search:topic-creative-coding"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 70,
+      "tier": "new_direction",
+      "fun_score": 100
+    },
     {
       "full_name": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "stars_today": 793,
-      "total_stars": 12591,
-      "forks": 972,
-      "is_fun": true,
-      "fun_tags": [
-        "桌面/系统",
-        "创意/音视频",
-        "AI/Agent"
+      "total_stars": 12605,
+      "forks": 974,
+      "created_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
       ],
-      "fun_score": 1043
-    },
-    {
-      "full_name": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "stars_today": 442,
-      "total_stars": 23458,
-      "forks": 2761,
-      "is_fun": true,
-      "fun_tags": [
-        "AI/Agent"
+      "from_trending": true,
+      "imitation_hits": [
+        "\\balternative\\s+(?:to|for)\\b",
+        "\\bgranola\\b"
       ],
-      "fun_score": 492
-    },
-    {
-      "full_name": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "stars_today": 400,
-      "total_stars": 129305,
-      "forks": 7919,
-      "is_fun": true,
-      "fun_tags": [
-        "AI/Agent"
+      "exploration_tags": [
+        "新奇交互/桌面"
       ],
-      "fun_score": 450
+      "negative_hits": [],
+      "is_imitation": true,
+      "is_exploration": true,
+      "age_days": null,
+      "tier": "mimic_hot",
+      "fun_score": 893
     },
     {
       "full_name": "ardia-browser/ardia",
       "url": "https://github.com/ardia-browser/ardia",
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "stars_today": 225,
-      "total_stars": 5376,
-      "forks": 661,
-      "is_fun": true,
-      "fun_tags": [
-        "桌面/系统"
+      "total_stars": 5379,
+      "forks": 662,
+      "created_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
       ],
-      "fun_score": 325
+      "from_trending": true,
+      "imitation_hits": [
+        "\\barc['’]?s?\\s+sidebar\\b",
+        "\\bdia['’]?s?\\s+polish\\b"
+      ],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": true,
+      "is_exploration": false,
+      "age_days": null,
+      "tier": "mimic_hot",
+      "fun_score": 225
     },
     {
       "full_name": "DayuanJiang/PecoFence",
       "url": "https://github.com/DayuanJiang/PecoFence",
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
       "stars_today": 183,
-      "total_stars": 1794,
+      "total_stars": 1796,
       "forks": 122,
-      "is_fun": true,
-      "fun_tags": [
-        "桌面/系统"
+      "created_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
       ],
-      "fun_score": 283
+      "from_trending": true,
+      "imitation_hits": [
+        "\\balternative\\s+(?:to|for)\\b",
+        "\\bstardock\\s+fences\\b",
+        "\\bfences\\s+alternative\\b"
+      ],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": true,
+      "is_exploration": false,
+      "age_days": null,
+      "tier": "mimic_hot",
+      "fun_score": 183
     },
     {
       "full_name": "shadijhade/glint",
       "url": "https://github.com/shadijhade/glint",
       "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
       "stars_today": 124,
-      "total_stars": 491,
+      "total_stars": 492,
       "forks": 37,
-      "is_fun": true,
-      "fun_tags": [
-        "桌面/系统"
+      "created_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
       ],
+      "from_trending": true,
+      "imitation_hits": [
+        "\\btime\\s+machine\\s+for\\s+folders\\b"
+      ],
+      "exploration_tags": [
+        "新奇交互/桌面"
+      ],
+      "negative_hits": [],
+      "is_imitation": true,
+      "is_exploration": true,
+      "age_days": null,
+      "tier": "mimic_hot",
       "fun_score": 224
     },
     {
-      "full_name": "henjicc/say-it",
-      "url": "https://github.com/henjicc/say-it",
-      "description": "开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant & subtitles",
-      "stars_today": 68,
-      "total_stars": 555,
-      "forks": 34,
-      "is_fun": true,
-      "fun_tags": [
-        "创意/音视频",
-        "AI/Agent"
+      "full_name": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "stars_today": 442,
+      "total_stars": 23464,
+      "forks": 2761,
+      "created_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
       ],
-      "fun_score": 218
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 442
+    },
+    {
+      "full_name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "stars_today": 400,
+      "total_stars": 129311,
+      "forks": 7919,
+      "created_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 400
     },
     {
       "full_name": "fabio-rovai/open-ontologies",
@@ -104,22 +2288,86 @@
       "stars_today": 125,
       "total_stars": 3472,
       "forks": 393,
-      "is_fun": false,
-      "fun_tags": [],
+      "created_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "tier": "hot_regular",
       "fun_score": 125
+    },
+    {
+      "full_name": "henjicc/say-it",
+      "url": "https://github.com/henjicc/say-it",
+      "description": "开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant & subtitles",
+      "stars_today": 68,
+      "total_stars": 556,
+      "forks": 34,
+      "created_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 68
+    },
+    {
+      "full_name": "tokio-rs/tokio",
+      "url": "https://github.com/tokio-rs/tokio",
+      "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
+      "stars_today": 27,
+      "total_stars": 34121,
+      "forks": 3551,
+      "created_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 27
     },
     {
       "full_name": "zeroclaw-labs/zeroclaw",
       "url": "https://github.com/zeroclaw-labs/zeroclaw",
       "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
       "stars_today": 25,
-      "total_stars": 33868,
+      "total_stars": 33869,
       "forks": 5105,
-      "is_fun": true,
-      "fun_tags": [
-        "AI/Agent"
+      "created_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
       ],
-      "fun_score": 75
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 25
     },
     {
       "full_name": "apache/maka",
@@ -128,22 +2376,64 @@
       "stars_today": 13,
       "total_stars": 6116,
       "forks": 608,
-      "is_fun": true,
-      "fun_tags": [
-        "AI/Agent"
+      "created_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
       ],
-      "fun_score": 63
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 13
     },
     {
-      "full_name": "tokio-rs/tokio",
-      "url": "https://github.com/tokio-rs/tokio",
-      "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
-      "stars_today": 27,
-      "total_stars": 34120,
-      "forks": 3551,
-      "is_fun": false,
-      "fun_tags": [],
-      "fun_score": 27
+      "full_name": "storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "stars_today": 0,
+      "total_stars": 54729,
+      "forks": 10735,
+      "created_at": "2026-10-31T14:50:00Z",
+      "topics": [],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": 51,
+      "tier": "hot_regular",
+      "fun_score": 0
+    },
+    {
+      "full_name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": "",
+      "stars_today": 0,
+      "total_stars": 29868,
+      "forks": 2420,
+      "created_at": "2026-12-17T15:10:54Z",
+      "topics": [],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": 4,
+      "tier": "hot_regular",
+      "fun_score": 0
     }
   ]
 }
