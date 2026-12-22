@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-22 10:17 UTC+08:00",
+  "fetched_at": "2026-12-22 10:39 UTC+08:00",
   "source": {
     "trending": "https://github.com/trending/rust?since=daily",
     "search": "GitHub Search API (language:rust, recent + topic filters)"
   },
   "counts": {
-    "new_direction": 54,
-    "mimic_hot": 4,
-    "hot_regular": 9,
-    "total": 67
+    "new_direction": 55,
+    "mimic_hot": 5,
+    "hot_regular": 5,
+    "total": 65
   },
   "repos": [
     {
@@ -19,6 +19,7 @@
       "total_stars": 1692,
       "forks": 136,
       "created_at": "2026-11-23T12:57:17Z",
+      "pushed_at": "2026-12-21T06:57:12Z",
       "topics": [
         "compatibility-layer",
         "d3d12",
@@ -47,8 +48,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 28,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 300
+      "fun_score": 399
     },
     {
       "full_name": "garvitsurana271/stambha",
@@ -58,6 +60,7 @@
       "total_stars": 430,
       "forks": 76,
       "created_at": "2026-11-22T06:43:09Z",
+      "pushed_at": "2026-12-21T21:45:02Z",
       "topics": [
         "apple-silicon",
         "arm64",
@@ -87,8 +90,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 29,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 300
+      "fun_score": 399
     },
     {
       "full_name": "joakimeriksson/fm1-emu",
@@ -98,6 +102,7 @@
       "total_stars": 426,
       "forks": 103,
       "created_at": "2026-10-12T15:57:42Z",
+      "pushed_at": "2026-12-21T18:37:01Z",
       "topics": [
         "c64",
         "chiptune",
@@ -128,8 +133,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 70,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 300
+      "fun_score": 399
     },
     {
       "full_name": "naveenpeng/pyxel-edit",
@@ -139,27 +145,28 @@
       "total_stars": 393,
       "forks": 0,
       "created_at": "2026-12-15T23:02:37Z",
+      "pushed_at": "2026-12-17T16:50:03Z",
       "topics": [
-        "haxe",
-        "pyxel-edit-desktop",
-        "game-development",
-        "retro-game",
-        "pyxel-edit-2026",
-        "game-engine",
-        "opengl",
-        "wasm",
-        "pyxel-edit-review",
-        "pyxel",
         "mit-license",
-        "graphics",
-        "game",
         "beginner-pyxel-edit",
-        "pyxel-edit-windows",
-        "pyxel-edit-tutorial",
+        "pyxel",
         "pyxel-edit",
-        "pixel-art",
+        "haxe",
+        "game-development",
         "pico-8",
-        "tic-80"
+        "game-engine",
+        "pyxel-edit-desktop",
+        "pyxel-edit-windows",
+        "opengl",
+        "pyxel-edit-review",
+        "game",
+        "retro-game",
+        "pyxel-edit-tutorial",
+        "tic-80",
+        "graphics",
+        "pixel-art",
+        "wasm",
+        "pyxel-edit-2026"
       ],
       "sources": [
         "search:topic-game",
@@ -177,8 +184,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 6,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 300
+      "fun_score": 399
     },
     {
       "full_name": "woods6205/ren-py-8",
@@ -188,27 +196,28 @@
       "total_stars": 389,
       "forks": 0,
       "created_at": "2026-12-15T23:09:33Z",
+      "pushed_at": "2026-12-17T16:51:26Z",
       "topics": [
-        "beginner-ren-py-8",
-        "ren-py-8-windows-11",
-        "homebrew",
-        "visual-novel",
-        "game-engine",
-        "godot",
-        "opengl",
-        "ren-py-8-course",
-        "playstation-portable",
-        "rendering",
-        "ren-py-8-tutorial",
-        "directx",
-        "game",
-        "graphics",
-        "3d",
-        "ren-py",
-        "ren-py-8-basics",
-        "py-8",
         "ren-py-8-guide",
-        "gamedev"
+        "ren-py",
+        "beginner-ren-py-8",
+        "3d",
+        "game-engine",
+        "homebrew",
+        "ren-py-8-basics",
+        "ren-py-8-course",
+        "opengl",
+        "visual-novel",
+        "directx",
+        "ren-py-8-tutorial",
+        "game",
+        "rendering",
+        "ren-py-8-windows-11",
+        "godot",
+        "gamedev",
+        "py-8",
+        "graphics",
+        "playstation-portable"
       ],
       "sources": [
         "search:topic-game",
@@ -225,8 +234,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 6,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 300
+      "fun_score": 399
     },
     {
       "full_name": "Baylel-Games/susuki",
@@ -236,6 +246,7 @@
       "total_stars": 250,
       "forks": 19,
       "created_at": "2026-12-13T22:58:24Z",
+      "pushed_at": "2026-12-22T01:54:22Z",
       "topics": [
         "game-engine",
         "pixel-art",
@@ -259,8 +270,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 8,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 300
+      "fun_score": 399
     },
     {
       "full_name": "brainfish-ai/motion",
@@ -270,6 +282,7 @@
       "total_stars": 32,
       "forks": 5,
       "created_at": "2026-11-30T05:54:17Z",
+      "pushed_at": "2026-12-21T17:28:09Z",
       "topics": [
         "3d-engine",
         "ai-agents",
@@ -306,8 +319,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 21,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 300
+      "fun_score": 332
     },
     {
       "full_name": "OutThisLife/azeroth-survivors-re",
@@ -317,6 +331,7 @@
       "total_stars": 711,
       "forks": 274,
       "created_at": "2026-10-13T03:23:38Z",
+      "pushed_at": "2026-10-26T16:00:38Z",
       "topics": [
         "bevy",
         "game",
@@ -338,8 +353,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 69,
+      "push_age_days": 56,
       "tier": "new_direction",
-      "fun_score": 200
+      "fun_score": 299
     },
     {
       "full_name": "0xtlt/forge",
@@ -349,6 +365,7 @@
       "total_stars": 655,
       "forks": 52,
       "created_at": "2026-11-14T17:57:00Z",
+      "pushed_at": "2026-12-21T17:55:54Z",
       "topics": [
         "build-cache",
         "cargo",
@@ -371,8 +388,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 37,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 200
+      "fun_score": 299
     },
     {
       "full_name": "openfugaku/openfugaku-tools",
@@ -382,6 +400,7 @@
       "total_stars": 532,
       "forks": 148,
       "created_at": "2026-10-15T16:34:15Z",
+      "pushed_at": "2026-12-22T02:12:59Z",
       "topics": [
         "ai-slop",
         "emulator",
@@ -401,8 +420,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 67,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 200
+      "fun_score": 299
     },
     {
       "full_name": "sarika-app/audio-imperia-nucleus-lite",
@@ -412,6 +432,7 @@
       "total_stars": 401,
       "forks": 0,
       "created_at": "2026-12-15T22:53:35Z",
+      "pushed_at": "2026-12-17T16:50:46Z",
       "topics": [
         "audio",
         "audio-imperia",
@@ -447,8 +468,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 6,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 200
+      "fun_score": 299
     },
     {
       "full_name": "Hill-rain8674/pixel-fx-designer",
@@ -458,6 +480,7 @@
       "total_stars": 392,
       "forks": 0,
       "created_at": "2026-12-15T22:30:33Z",
+      "pushed_at": "2026-12-17T16:45:16Z",
       "topics": [
         "android",
         "animation",
@@ -493,8 +516,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 6,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 200
+      "fun_score": 299
     },
     {
       "full_name": "Xuealexander/graphicsgale",
@@ -504,6 +528,7 @@
       "total_stars": 390,
       "forks": 0,
       "created_at": "2026-12-15T22:35:11Z",
+      "pushed_at": "2026-12-17T16:46:48Z",
       "topics": [
         "animation",
         "drawing",
@@ -539,8 +564,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 6,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 200
+      "fun_score": 299
     },
     {
       "full_name": "abigailpetrov2003/iar-embedded-workbench",
@@ -550,6 +576,7 @@
       "total_stars": 189,
       "forks": 0,
       "created_at": "2026-12-13T04:51:36Z",
+      "pushed_at": "2026-12-17T17:01:52Z",
       "topics": [
         "embedded",
         "embedded-workbench",
@@ -585,8 +612,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 8,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 200
+      "fun_score": 299
     },
     {
       "full_name": "artemtsitronov/glacex",
@@ -596,6 +624,7 @@
       "total_stars": 154,
       "forks": 8,
       "created_at": "2026-08-29T08:08:00Z",
+      "pushed_at": "2026-12-21T15:14:09Z",
       "topics": [
         "accessibility",
         "cargo",
@@ -625,8 +654,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 114,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 200
+      "fun_score": 299
     },
     {
       "full_name": "ybouane/flashraw",
@@ -636,6 +666,7 @@
       "total_stars": 145,
       "forks": 9,
       "created_at": "2026-10-02T18:33:40Z",
+      "pushed_at": "2026-12-06T20:13:33Z",
       "topics": [
         "camera-raw",
         "decoder",
@@ -664,8 +695,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 80,
+      "push_age_days": 15,
       "tier": "new_direction",
-      "fun_score": 200
+      "fun_score": 299
     },
     {
       "full_name": "opencodepers/Stream",
@@ -675,6 +707,7 @@
       "total_stars": 16,
       "forks": 1,
       "created_at": "2026-12-05T17:00:42Z",
+      "pushed_at": "2026-12-19T21:01:08Z",
       "topics": [
         "3d",
         "desktop-app",
@@ -699,8 +732,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 16,
+      "push_age_days": 2,
       "tier": "new_direction",
-      "fun_score": 200
+      "fun_score": 216
     },
     {
       "full_name": "bradbrok/destruct-o-vision",
@@ -710,6 +744,7 @@
       "total_stars": 12,
       "forks": 1,
       "created_at": "2026-10-21T23:58:22Z",
+      "pushed_at": "2026-12-16T05:11:04Z",
       "topics": [
         "analog-video",
         "creative-coding",
@@ -735,17 +770,45 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 61,
+      "push_age_days": 5,
       "tier": "new_direction",
-      "fun_score": 200
+      "fun_score": 212
+    },
+    {
+      "full_name": "shadijhade/glint",
+      "url": "https://github.com/shadijhade/glint",
+      "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
+      "stars_today": 124,
+      "total_stars": 494,
+      "forks": 37,
+      "created_at": null,
+      "pushed_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新奇交互/桌面"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": null,
+      "push_age_days": null,
+      "tier": "new_direction",
+      "fun_score": 224
     },
     {
       "full_name": "storytold/photocraft",
       "url": "https://github.com/storytold/photocraft",
       "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
       "stars_today": 0,
-      "total_stars": 85432,
+      "total_stars": 85433,
       "forks": 14807,
       "created_at": "2026-09-30T13:37:48Z",
+      "pushed_at": "2026-12-22T02:33:10Z",
       "topics": [
         "art",
         "image-editing",
@@ -767,17 +830,19 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 82,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "stars_today": 0,
-      "total_stars": 31182,
-      "forks": 1034,
+      "total_stars": 31240,
+      "forks": 1036,
       "created_at": "2026-10-12T12:11:07Z",
+      "pushed_at": "2026-12-21T15:50:55Z",
       "topics": [
         "gpui",
         "process-manager",
@@ -799,17 +864,19 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 70,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "anefzaoui/misterdownloadmanager",
       "url": "https://github.com/anefzaoui/misterdownloadmanager",
       "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
       "stars_today": 0,
-      "total_stars": 26356,
+      "total_stars": 26360,
       "forks": 2165,
       "created_at": "2026-10-29T01:25:19Z",
+      "pushed_at": "2026-12-22T02:36:08Z",
       "topics": [
         "bittorrent-client",
         "debrid",
@@ -844,17 +911,19 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 54,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "storytold/pdfcraft",
       "url": "https://github.com/storytold/pdfcraft",
       "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
       "stars_today": 0,
-      "total_stars": 24169,
+      "total_stars": 24173,
       "forks": 8158,
       "created_at": "2026-09-30T13:39:37Z",
+      "pushed_at": "2026-12-22T02:24:09Z",
       "topics": [
         "document-processing",
         "documents",
@@ -877,17 +946,19 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 82,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "Koimsurai/Arke",
       "url": "https://github.com/Koimsurai/Arke",
       "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
       "stars_today": 0,
-      "total_stars": 22991,
+      "total_stars": 23021,
       "forks": 918,
       "created_at": "2026-11-08T17:57:47Z",
+      "pushed_at": "2026-12-21T11:26:42Z",
       "topics": [
         "file-explorer",
         "file-manager",
@@ -908,17 +979,19 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 43,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "tangency-labs/solidcraft",
       "url": "https://github.com/tangency-labs/solidcraft",
       "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
       "stars_today": 0,
-      "total_stars": 22491,
+      "total_stars": 22493,
       "forks": 3286,
       "created_at": "2026-10-07T18:57:48Z",
+      "pushed_at": "2026-12-22T02:30:38Z",
       "topics": [
         "3d-modeling",
         "brep",
@@ -942,8 +1015,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 75,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "crmne/spotifast",
@@ -953,6 +1027,7 @@
       "total_stars": 12401,
       "forks": 815,
       "created_at": "2026-08-27T12:46:32Z",
+      "pushed_at": "2026-12-21T13:54:38Z",
       "topics": [
         "audio",
         "cross-platform",
@@ -983,8 +1058,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 116,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "indexable-inc/blaze",
@@ -994,6 +1070,7 @@
       "total_stars": 3449,
       "forks": 133,
       "created_at": "2026-10-19T23:31:09Z",
+      "pushed_at": "2026-12-22T02:22:48Z",
       "topics": [
         "cargo",
         "compiler",
@@ -1016,8 +1093,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 63,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "beautifulrem/tdl-next",
@@ -1027,6 +1105,7 @@
       "total_stars": 3041,
       "forks": 66,
       "created_at": "2026-11-26T17:00:03Z",
+      "pushed_at": "2026-12-21T19:26:25Z",
       "topics": [
         "cli",
         "downloader",
@@ -1055,8 +1134,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 25,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "UCSLabs/mailcraft",
@@ -1066,6 +1146,7 @@
       "total_stars": 1247,
       "forks": 334,
       "created_at": "2026-10-12T21:30:57Z",
+      "pushed_at": "2026-12-22T02:31:40Z",
       "topics": [
         "calendar",
         "egui",
@@ -1090,8 +1171,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 70,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "mizorewww/gdirect",
@@ -1101,6 +1183,7 @@
       "total_stars": 867,
       "forks": 70,
       "created_at": "2026-10-25T05:52:22Z",
+      "pushed_at": "2026-12-15T14:20:52Z",
       "topics": [
         "aria2",
         "downloader",
@@ -1121,8 +1204,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 57,
+      "push_age_days": 6,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "can1357/pon",
@@ -1132,6 +1216,7 @@
       "total_stars": 586,
       "forks": 21,
       "created_at": "2026-07-02T16:44:07Z",
+      "pushed_at": "2026-10-16T10:41:18Z",
       "topics": [
         "aot",
         "compiler",
@@ -1155,17 +1240,19 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 172,
+      "push_age_days": 66,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "qu8n/mddog",
       "url": "https://github.com/qu8n/mddog",
       "description": "Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math",
       "stars_today": 0,
-      "total_stars": 580,
+      "total_stars": 581,
       "forks": 28,
       "created_at": "2026-10-24T19:14:31Z",
+      "pushed_at": "2026-12-21T21:57:30Z",
       "topics": [
         "cli",
         "herdr-app",
@@ -1187,8 +1274,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 58,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "dsmurrell/onkey",
@@ -1198,6 +1286,7 @@
       "total_stars": 463,
       "forks": 34,
       "created_at": "2026-10-18T22:33:23Z",
+      "pushed_at": "2026-12-20T20:09:00Z",
       "topics": [
         "apple-silicon",
         "audio",
@@ -1223,8 +1312,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 64,
+      "push_age_days": 1,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "wie-project/kakehashi",
@@ -1234,6 +1324,7 @@
       "total_stars": 453,
       "forks": 11,
       "created_at": "2026-07-24T17:03:42Z",
+      "pushed_at": "2026-12-21T05:02:05Z",
       "topics": [
         "darling",
         "emulator",
@@ -1256,8 +1347,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 150,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "jordond/dfdu",
@@ -1267,6 +1359,7 @@
       "total_stars": 410,
       "forks": 13,
       "created_at": "2026-10-26T16:59:19Z",
+      "pushed_at": "2026-12-21T20:43:14Z",
       "topics": [
         "cli",
         "command-line-tool",
@@ -1300,8 +1393,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 56,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "arkadyteam/tracktion-hyperion",
@@ -1311,6 +1405,7 @@
       "total_stars": 399,
       "forks": 0,
       "created_at": "2026-12-15T22:53:08Z",
+      "pushed_at": "2026-12-17T16:47:04Z",
       "topics": [
         "audio",
         "beginner-biotek-2",
@@ -1345,8 +1440,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 6,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "tc3lik/tracktion-biotek-3",
@@ -1356,6 +1452,7 @@
       "total_stars": 399,
       "forks": 0,
       "created_at": "2026-12-15T23:18:38Z",
+      "pushed_at": "2026-12-17T16:51:06Z",
       "topics": [
         "audio",
         "beginner-biotek-2",
@@ -1390,8 +1487,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 6,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "best-deep-sand-402/topaz-gigapixel-ai-7",
@@ -1401,6 +1499,7 @@
       "total_stars": 398,
       "forks": 0,
       "created_at": "2026-12-15T22:27:59Z",
+      "pushed_at": "2026-12-17T16:46:57Z",
       "topics": [
         "developer-tools",
         "emulator",
@@ -1435,8 +1534,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 6,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "mishrarashid2000/sgo-mistika-boutique",
@@ -1446,6 +1546,7 @@
       "total_stars": 398,
       "forks": 0,
       "created_at": "2026-12-15T22:08:21Z",
+      "pushed_at": "2026-12-17T16:49:56Z",
       "topics": [
         "audio",
         "audio-plugin",
@@ -1480,8 +1581,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 6,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "richardyildirim/rpg-maker-unite",
@@ -1491,6 +1593,7 @@
       "total_stars": 393,
       "forks": 0,
       "created_at": "2026-12-15T22:51:57Z",
+      "pushed_at": "2026-12-17T16:50:28Z",
       "topics": [
         "beginner-rpg-maker-unite",
         "dart",
@@ -1525,8 +1628,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 6,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "Zeynepm696/terragen-4-creative",
@@ -1536,6 +1640,7 @@
       "total_stars": 392,
       "forks": 0,
       "created_at": "2026-12-15T23:19:56Z",
+      "pushed_at": "2026-12-17T16:46:54Z",
       "topics": [
         "3d",
         "beginner-creative-4",
@@ -1570,8 +1675,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 6,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "Blu3Plus87/godot-4-4",
@@ -1581,6 +1687,7 @@
       "total_stars": 390,
       "forks": 0,
       "created_at": "2026-12-15T22:33:24Z",
+      "pushed_at": "2026-12-17T16:46:23Z",
       "topics": [
         "addon",
         "game",
@@ -1615,8 +1722,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 6,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "Teresav74/lumberyard",
@@ -1626,6 +1734,7 @@
       "total_stars": 389,
       "forks": 0,
       "created_at": "2026-12-15T22:18:05Z",
+      "pushed_at": "2026-12-17T16:46:32Z",
       "topics": [
         "amazon-lumberyard-features",
         "amazon-lumberyard-gem",
@@ -1660,8 +1769,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 6,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "pgrundev/pgterm",
@@ -1671,6 +1781,7 @@
       "total_stars": 376,
       "forks": 17,
       "created_at": "2026-08-27T15:48:53Z",
+      "pushed_at": "2026-10-03T05:14:06Z",
       "topics": [
         "postgres",
         "postgresql",
@@ -1690,8 +1801,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 116,
+      "push_age_days": 79,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "vx-lang/Vx",
@@ -1701,6 +1813,7 @@
       "total_stars": 334,
       "forks": 49,
       "created_at": "2026-09-09T04:05:21Z",
+      "pushed_at": "2026-12-21T20:30:12Z",
       "topics": [
         "compiler",
         "heterogeneous-computing",
@@ -1722,8 +1835,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 103,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "nilres/OpenECraft",
@@ -1733,6 +1847,7 @@
       "total_stars": 229,
       "forks": 49,
       "created_at": "2026-10-19T18:37:34Z",
+      "pushed_at": "2026-12-22T02:37:46Z",
       "topics": [
         "3d",
         "cad",
@@ -1767,8 +1882,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 63,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "foxcraftproxy08/touchdesigner",
@@ -1778,6 +1894,7 @@
       "total_stars": 191,
       "forks": 0,
       "created_at": "2026-12-13T14:13:32Z",
+      "pushed_at": "2026-12-17T17:05:05Z",
       "topics": [
         "animation",
         "creative-coding",
@@ -1812,8 +1929,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 8,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "Agarwal60/stm32cubeide",
@@ -1823,6 +1941,7 @@
       "total_stars": 190,
       "forks": 0,
       "created_at": "2026-12-13T14:08:49Z",
+      "pushed_at": "2026-12-17T17:04:21Z",
       "topics": [
         "embedded",
         "stm32",
@@ -1857,8 +1976,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 8,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "Geraldarora/segger-embedded-studio",
@@ -1868,6 +1988,7 @@
       "total_stars": 189,
       "forks": 0,
       "created_at": "2026-12-13T02:25:31Z",
+      "pushed_at": "2026-12-17T17:03:18Z",
       "topics": [
         "beginner-segger-embedded",
         "embedded",
@@ -1901,9 +2022,10 @@
       "negative_hits": [],
       "is_imitation": false,
       "is_exploration": true,
-      "age_days": 8,
+      "age_days": 9,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "Hub3lov/synopsys-ic-compiler-ii",
@@ -1913,6 +2035,7 @@
       "total_stars": 188,
       "forks": 0,
       "created_at": "2026-12-13T02:48:19Z",
+      "pushed_at": "2026-12-17T17:04:18Z",
       "topics": [
         "compiler",
         "compiler-ii",
@@ -1947,8 +2070,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 8,
+      "push_age_days": 4,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "expo/ibex",
@@ -1958,6 +2082,7 @@
       "total_stars": 174,
       "forks": 10,
       "created_at": "2026-12-02T08:13:48Z",
+      "pushed_at": "2026-12-21T23:06:52Z",
       "topics": [
         "capsec",
         "embedded",
@@ -1980,8 +2105,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 19,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "The-Istasha/memguard-rs",
@@ -1991,6 +2117,7 @@
       "total_stars": 123,
       "forks": 2,
       "created_at": "2026-07-13T21:08:48Z",
+      "pushed_at": "2026-10-07T08:10:54Z",
       "topics": [
         "constant-time",
         "crypto",
@@ -2019,8 +2146,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 161,
+      "push_age_days": 75,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "Ali-Marandi/RustTextAdventure",
@@ -2030,6 +2158,7 @@
       "total_stars": 112,
       "forks": 0,
       "created_at": "2026-07-31T19:09:09Z",
+      "pushed_at": "2026-09-01T01:38:18Z",
       "topics": [
         "cli-game",
         "creative-coding",
@@ -2053,8 +2182,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 143,
+      "push_age_days": 112,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 199
     },
     {
       "full_name": "georgewoodall82/lv-studio",
@@ -2064,6 +2194,7 @@
       "total_stars": 87,
       "forks": 3,
       "created_at": "2026-12-06T18:18:58Z",
+      "pushed_at": "2026-12-21T20:12:23Z",
       "topics": [
         "egui",
         "embedded",
@@ -2085,8 +2216,9 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 15,
+      "push_age_days": 0,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 187
     },
     {
       "full_name": "alexanderalber/penumbra",
@@ -2096,6 +2228,7 @@
       "total_stars": 30,
       "forks": 2,
       "created_at": "2026-10-12T13:05:20Z",
+      "pushed_at": "2026-12-18T21:46:06Z",
       "topics": [
         "blob-tracking",
         "creative-coding",
@@ -2130,17 +2263,19 @@
       "is_imitation": false,
       "is_exploration": true,
       "age_days": 70,
+      "push_age_days": 3,
       "tier": "new_direction",
-      "fun_score": 100
+      "fun_score": 130
     },
     {
       "full_name": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "stars_today": 793,
-      "total_stars": 12605,
+      "total_stars": 12621,
       "forks": 974,
       "created_at": null,
+      "pushed_at": null,
       "topics": [],
       "sources": [
         "trending"
@@ -2157,6 +2292,7 @@
       "is_imitation": true,
       "is_exploration": true,
       "age_days": null,
+      "push_age_days": null,
       "tier": "mimic_hot",
       "fun_score": 893
     },
@@ -2165,9 +2301,10 @@
       "url": "https://github.com/ardia-browser/ardia",
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "stars_today": 225,
-      "total_stars": 5379,
-      "forks": 662,
+      "total_stars": 5383,
+      "forks": 663,
       "created_at": null,
+      "pushed_at": null,
       "topics": [],
       "sources": [
         "trending"
@@ -2182,6 +2319,7 @@
       "is_imitation": true,
       "is_exploration": false,
       "age_days": null,
+      "push_age_days": null,
       "tier": "mimic_hot",
       "fun_score": 225
     },
@@ -2190,9 +2328,10 @@
       "url": "https://github.com/DayuanJiang/PecoFence",
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
       "stars_today": 183,
-      "total_stars": 1796,
+      "total_stars": 1797,
       "forks": 122,
       "created_at": null,
+      "pushed_at": null,
       "topics": [],
       "sources": [
         "trending"
@@ -2208,43 +2347,88 @@
       "is_imitation": true,
       "is_exploration": false,
       "age_days": null,
+      "push_age_days": null,
       "tier": "mimic_hot",
       "fun_score": 183
     },
     {
-      "full_name": "shadijhade/glint",
-      "url": "https://github.com/shadijhade/glint",
-      "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
-      "stars_today": 124,
-      "total_stars": 492,
-      "forks": 37,
-      "created_at": null,
-      "topics": [],
-      "sources": [
-        "trending"
+      "full_name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "stars_today": 0,
+      "total_stars": 35327,
+      "forks": 2698,
+      "created_at": "2026-12-02T18:09:07Z",
+      "pushed_at": "2026-12-22T02:24:46Z",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
       ],
-      "from_trending": true,
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
       "imitation_hits": [
-        "\\btime\\s+machine\\s+for\\s+folders\\b"
+        "\\balternative\\s+(?:to|for)\\b"
+      ],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": true,
+      "is_exploration": false,
+      "age_days": 19,
+      "push_age_days": 0,
+      "tier": "mimic_hot",
+      "fun_score": 99
+    },
+    {
+      "full_name": "pingdotgg/ts-rust",
+      "url": "https://github.com/pingdotgg/ts-rust",
+      "description": "An experimental Rust port of the TypeScript 7 compiler (tsc)",
+      "stars_today": 0,
+      "total_stars": 1739,
+      "forks": 120,
+      "created_at": "2026-10-07T05:17:07Z",
+      "pushed_at": "2026-12-21T23:46:14Z",
+      "topics": [
+        "compiler",
+        "rust",
+        "tsc",
+        "typescript"
+      ],
+      "sources": [
+        "search:topic-compiler"
+      ],
+      "from_trending": false,
+      "imitation_hits": [
+        "\\bport\\s+of\\b"
       ],
       "exploration_tags": [
-        "新奇交互/桌面"
+        "新范式/实验",
+        "编译器/语言"
       ],
       "negative_hits": [],
       "is_imitation": true,
       "is_exploration": true,
-      "age_days": null,
+      "age_days": 75,
+      "push_age_days": 0,
       "tier": "mimic_hot",
-      "fun_score": 224
+      "fun_score": 299
     },
     {
       "full_name": "1jehuang/jcode",
       "url": "https://github.com/1jehuang/jcode",
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "stars_today": 442,
-      "total_stars": 23464,
-      "forks": 2761,
+      "total_stars": 23467,
+      "forks": 2762,
       "created_at": null,
+      "pushed_at": null,
       "topics": [],
       "sources": [
         "trending"
@@ -2256,39 +2440,19 @@
       "is_imitation": false,
       "is_exploration": false,
       "age_days": null,
+      "push_age_days": null,
       "tier": "hot_regular",
       "fun_score": 442
-    },
-    {
-      "full_name": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "stars_today": 400,
-      "total_stars": 129311,
-      "forks": 7919,
-      "created_at": null,
-      "topics": [],
-      "sources": [
-        "trending"
-      ],
-      "from_trending": true,
-      "imitation_hits": [],
-      "exploration_tags": [],
-      "negative_hits": [],
-      "is_imitation": false,
-      "is_exploration": false,
-      "age_days": null,
-      "tier": "hot_regular",
-      "fun_score": 400
     },
     {
       "full_name": "fabio-rovai/open-ontologies",
       "url": "https://github.com/fabio-rovai/open-ontologies",
       "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "stars_today": 125,
-      "total_stars": 3472,
+      "total_stars": 3473,
       "forks": 393,
       "created_at": null,
+      "pushed_at": null,
       "topics": [],
       "sources": [
         "trending"
@@ -2300,6 +2464,7 @@
       "is_imitation": false,
       "is_exploration": false,
       "age_days": null,
+      "push_age_days": null,
       "tier": "hot_regular",
       "fun_score": 125
     },
@@ -2311,6 +2476,7 @@
       "total_stars": 556,
       "forks": 34,
       "created_at": null,
+      "pushed_at": null,
       "topics": [],
       "sources": [
         "trending"
@@ -2322,83 +2488,19 @@
       "is_imitation": false,
       "is_exploration": false,
       "age_days": null,
+      "push_age_days": null,
       "tier": "hot_regular",
       "fun_score": 68
-    },
-    {
-      "full_name": "tokio-rs/tokio",
-      "url": "https://github.com/tokio-rs/tokio",
-      "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
-      "stars_today": 27,
-      "total_stars": 34121,
-      "forks": 3551,
-      "created_at": null,
-      "topics": [],
-      "sources": [
-        "trending"
-      ],
-      "from_trending": true,
-      "imitation_hits": [],
-      "exploration_tags": [],
-      "negative_hits": [],
-      "is_imitation": false,
-      "is_exploration": false,
-      "age_days": null,
-      "tier": "hot_regular",
-      "fun_score": 27
-    },
-    {
-      "full_name": "zeroclaw-labs/zeroclaw",
-      "url": "https://github.com/zeroclaw-labs/zeroclaw",
-      "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
-      "stars_today": 25,
-      "total_stars": 33869,
-      "forks": 5105,
-      "created_at": null,
-      "topics": [],
-      "sources": [
-        "trending"
-      ],
-      "from_trending": true,
-      "imitation_hits": [],
-      "exploration_tags": [],
-      "negative_hits": [],
-      "is_imitation": false,
-      "is_exploration": false,
-      "age_days": null,
-      "tier": "hot_regular",
-      "fun_score": 25
-    },
-    {
-      "full_name": "apache/maka",
-      "url": "https://github.com/apache/maka",
-      "description": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.",
-      "stars_today": 13,
-      "total_stars": 6116,
-      "forks": 608,
-      "created_at": null,
-      "topics": [],
-      "sources": [
-        "trending"
-      ],
-      "from_trending": true,
-      "imitation_hits": [],
-      "exploration_tags": [],
-      "negative_hits": [],
-      "is_imitation": false,
-      "is_exploration": false,
-      "age_days": null,
-      "tier": "hot_regular",
-      "fun_score": 13
     },
     {
       "full_name": "storytold/craft-anything",
       "url": "https://github.com/storytold/craft-anything",
       "description": "Craft Anything: understand how any software works, and craft your own.",
       "stars_today": 0,
-      "total_stars": 54729,
-      "forks": 10735,
+      "total_stars": 54733,
+      "forks": 10737,
       "created_at": "2026-10-31T14:50:00Z",
+      "pushed_at": "2026-12-21T23:39:08Z",
       "topics": [],
       "sources": [
         "search:new-stars"
@@ -2410,17 +2512,19 @@
       "is_imitation": false,
       "is_exploration": false,
       "age_days": 51,
+      "push_age_days": 0,
       "tier": "hot_regular",
-      "fun_score": 0
+      "fun_score": 99
     },
     {
       "full_name": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
       "description": "",
       "stars_today": 0,
-      "total_stars": 29868,
-      "forks": 2420,
+      "total_stars": 29904,
+      "forks": 2425,
       "created_at": "2026-12-17T15:10:54Z",
+      "pushed_at": "2026-12-17T18:59:46Z",
       "topics": [],
       "sources": [
         "search:new-stars"
@@ -2432,8 +2536,9 @@
       "is_imitation": false,
       "is_exploration": false,
       "age_days": 4,
+      "push_age_days": 4,
       "tier": "hot_regular",
-      "fun_score": 0
+      "fun_score": 99
     }
   ]
 }
