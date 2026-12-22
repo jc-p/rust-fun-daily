@@ -1,0 +1,143 @@
+{
+  "fetched_at": "2026-12-22 09:53 UTC+08:00",
+  "source": "https://github.com/trending/rust?since=daily",
+  "count": 11,
+  "repos": [
+    {
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars_today": 793,
+      "total_stars": 12585,
+      "forks": 972,
+      "is_fun": true,
+      "fun_reasons": [
+        "bot",
+        "ai"
+      ],
+      "fun_score": 993
+    },
+    {
+      "full_name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "stars_today": 400,
+      "total_stars": 129305,
+      "forks": 7919,
+      "is_fun": true,
+      "fun_reasons": [
+        "ai"
+      ],
+      "fun_score": 500
+    },
+    {
+      "full_name": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "stars_today": 442,
+      "total_stars": 23453,
+      "forks": 2760,
+      "is_fun": false,
+      "fun_reasons": [],
+      "fun_score": 442
+    },
+    {
+      "full_name": "ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia",
+      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "stars_today": 225,
+      "total_stars": 5375,
+      "forks": 661,
+      "is_fun": true,
+      "fun_reasons": [
+        "cli",
+        "os"
+      ],
+      "fun_score": 425
+    },
+    {
+      "full_name": "fabio-rovai/open-ontologies",
+      "url": "https://github.com/fabio-rovai/open-ontologies",
+      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+      "stars_today": 125,
+      "total_stars": 3471,
+      "forks": 393,
+      "is_fun": true,
+      "fun_reasons": [
+        "ai"
+      ],
+      "fun_score": 225
+    },
+    {
+      "full_name": "zeroclaw-labs/zeroclaw",
+      "url": "https://github.com/zeroclaw-labs/zeroclaw",
+      "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
+      "stars_today": 25,
+      "total_stars": 33868,
+      "forks": 5105,
+      "is_fun": true,
+      "fun_reasons": [
+        "os",
+        "ai"
+      ],
+      "fun_score": 225
+    },
+    {
+      "full_name": "DayuanJiang/PecoFence",
+      "url": "https://github.com/DayuanJiang/PecoFence",
+      "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
+      "stars_today": 183,
+      "total_stars": 1794,
+      "forks": 122,
+      "is_fun": false,
+      "fun_reasons": [],
+      "fun_score": 183
+    },
+    {
+      "full_name": "henjicc/say-it",
+      "url": "https://github.com/henjicc/say-it",
+      "description": "开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant & subtitles",
+      "stars_today": 68,
+      "total_stars": 555,
+      "forks": 34,
+      "is_fun": true,
+      "fun_reasons": [
+        "ai"
+      ],
+      "fun_score": 168
+    },
+    {
+      "full_name": "shadijhade/glint",
+      "url": "https://github.com/shadijhade/glint",
+      "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
+      "stars_today": 124,
+      "total_stars": 490,
+      "forks": 37,
+      "is_fun": false,
+      "fun_reasons": [],
+      "fun_score": 124
+    },
+    {
+      "full_name": "tokio-rs/tokio",
+      "url": "https://github.com/tokio-rs/tokio",
+      "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
+      "stars_today": 27,
+      "total_stars": 34119,
+      "forks": 3551,
+      "is_fun": false,
+      "fun_reasons": [],
+      "fun_score": 27
+    },
+    {
+      "full_name": "apache/maka",
+      "url": "https://github.com/apache/maka",
+      "description": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.",
+      "stars_today": 13,
+      "total_stars": 6116,
+      "forks": 608,
+      "is_fun": false,
+      "fun_reasons": [],
+      "fun_score": 13
+    }
+  ]
+}
