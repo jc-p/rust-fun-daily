@@ -1,0 +1,2576 @@
+{
+  "fetched_at": "2026-12-31 17:02 UTC+08:00",
+  "source": {
+    "trending": "https://github.com/trending/rust?since=daily",
+    "search": "GitHub Search API (language:rust, recent + topic filters)"
+  },
+  "counts": {
+    "new_direction": 54,
+    "mimic_hot": 4,
+    "hot_regular": 11,
+    "total": 69
+  },
+  "repos": [
+    {
+      "full_name": "IgorKonovalov/Svet",
+      "url": "https://github.com/IgorKonovalov/Svet",
+      "description": "Reusable Rust voxel engine: streaming 10 cm worlds ray-marched in wgpu/WGSL compute shaders, deterministic runtime edits, HRTF audio, and composable library crates.",
+      "stars_today": 0,
+      "total_stars": 40,
+      "forks": 3,
+      "created_at": "2026-10-16T06:35:22Z",
+      "pushed_at": "2026-12-30T01:57:11Z",
+      "topics": [
+        "compute-shaders",
+        "deterministic",
+        "egui",
+        "game-engine",
+        "gamedev",
+        "global-illumination",
+        "graphics",
+        "hrtf",
+        "procedural-generation",
+        "ray-marching",
+        "rust",
+        "spatial-audio",
+        "voxel",
+        "voxel-engine",
+        "voxel-game-engine",
+        "webassembly",
+        "wgpu",
+        "wgsl"
+      ],
+      "sources": [
+        "search:topic-graphics"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "图形/渲染",
+        "WASM/模拟",
+        "新奇交互/桌面"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 76,
+      "push_age_days": 1,
+      "tier": "new_direction",
+      "fun_score": 440
+    },
+    {
+      "full_name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "stars_today": 0,
+      "total_stars": 4008,
+      "forks": 442,
+      "created_at": "2026-12-28T04:20:34Z",
+      "pushed_at": "2026-12-31T08:05:20Z",
+      "topics": [
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator",
+        "jit",
+        "lightweight",
+        "low-memory",
+        "rust",
+        "webassembly"
+      ],
+      "sources": [
+        "search:topic-emulator"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "编译器/语言",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 3,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 399
+    },
+    {
+      "full_name": "zortos293/XSEmu",
+      "url": "https://github.com/zortos293/XSEmu",
+      "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+      "stars_today": 0,
+      "total_stars": 1692,
+      "forks": 134,
+      "created_at": "2026-11-23T12:57:17Z",
+      "pushed_at": "2026-12-31T06:52:07Z",
+      "topics": [
+        "compatibility-layer",
+        "d3d12",
+        "dxil",
+        "emulator",
+        "gdk",
+        "hlsl",
+        "rdna2",
+        "rust",
+        "shader-recompiler",
+        "windows",
+        "xbox",
+        "xbox-series"
+      ],
+      "sources": [
+        "search:topic-emulator"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新范式/实验",
+        "游戏/引擎",
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 37,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 399
+    },
+    {
+      "full_name": "garvitsurana271/stambha",
+      "url": "https://github.com/garvitsurana271/stambha",
+      "description": "Run Apple-silicon macOS on your PC: desktops and laptops. NVIDIA and AMD Radeon graphics, Intel built-in graphics experimental, macOS's own Wi-Fi menu, Bluetooth and sound.",
+      "stars_today": 0,
+      "total_stars": 550,
+      "forks": 98,
+      "created_at": "2026-11-22T06:43:09Z",
+      "pushed_at": "2026-12-29T14:17:11Z",
+      "topics": [
+        "apple-silicon",
+        "arm64",
+        "binary-translation",
+        "emulator",
+        "hackintosh",
+        "laptop",
+        "macos",
+        "metal",
+        "nvidia",
+        "rust",
+        "uefi",
+        "wifi",
+        "x86-64"
+      ],
+      "sources": [
+        "search:topic-emulator"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新范式/实验",
+        "游戏/引擎",
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 39,
+      "push_age_days": 1,
+      "tier": "new_direction",
+      "fun_score": 399
+    },
+    {
+      "full_name": "Baylel-Games/susuki",
+      "url": "https://github.com/Baylel-Games/susuki",
+      "description": "Rust game engine for 2.5D pixel art on desktop and WebGPU. Build with stacked sprites, run scripted gameplay tests and capture screenshots with Codex or Claude Code.",
+      "stars_today": 0,
+      "total_stars": 343,
+      "forks": 34,
+      "created_at": "2026-12-13T22:58:24Z",
+      "pushed_at": "2026-12-30T22:54:55Z",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "game-development",
+        "game-engine",
+        "pixel-art",
+        "rust",
+        "sprite-stacking",
+        "wasm",
+        "webgpu",
+        "wgpu"
+      ],
+      "sources": [
+        "search:topic-wasm"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "图形/渲染",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 17,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 399
+    },
+    {
+      "full_name": "brainfish-ai/motion",
+      "url": "https://github.com/brainfish-ai/motion",
+      "description": "A Rust + wgpu 3D engine for AI agents. Build and drive animated, interactive 3D scenes from TypeScript on WebGPU and WebGL2, with physics, Gaussian splats and WebXR.",
+      "stars_today": 0,
+      "total_stars": 33,
+      "forks": 5,
+      "created_at": "2026-11-30T05:54:17Z",
+      "pushed_at": "2026-12-28T17:27:14Z",
+      "topics": [
+        "3d-engine",
+        "ai-agents",
+        "animation",
+        "controlnet",
+        "creative-coding",
+        "game-engine",
+        "gaussian-splatting",
+        "generative-ai",
+        "llm",
+        "mcp",
+        "motion-graphics",
+        "physics",
+        "rendering",
+        "rust",
+        "typescript",
+        "wasm",
+        "webgl2",
+        "webgpu",
+        "webxr",
+        "wgpu"
+      ],
+      "sources": [
+        "search:topic-creative-coding"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "图形/渲染",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 31,
+      "push_age_days": 2,
+      "tier": "new_direction",
+      "fun_score": 333
+    },
+    {
+      "full_name": "0xtlt/forge",
+      "url": "https://github.com/0xtlt/forge",
+      "description": "One compiler backend and shared build cache for 9 languages (Rust, C, C++, Zig, Go, Swift, Blood, Objective-C/C++). Zero LLVM. Targets x86-64, AArch64, and WebAssembly.",
+      "stars_today": 0,
+      "total_stars": 803,
+      "forks": 64,
+      "created_at": "2026-11-14T17:57:00Z",
+      "pushed_at": "2026-12-31T08:44:15Z",
+      "topics": [
+        "aarch64",
+        "allocator",
+        "blood",
+        "build-cache",
+        "build-system",
+        "c",
+        "cargo",
+        "codegen",
+        "compiler",
+        "cpp",
+        "go",
+        "objective-c",
+        "rust",
+        "rustc",
+        "swift",
+        "webassembly",
+        "x86-64",
+        "zig"
+      ],
+      "sources": [
+        "search:topic-compiler"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "编译器/语言",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 46,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 299
+    },
+    {
+      "full_name": "owens-denise/audio-imperia-nucleus",
+      "url": "https://github.com/owens-denise/audio-imperia-nucleus",
+      "description": "Audio Imperia Nucleus packages the company's orchestral sample library for film and game composers, with a built-in arpeggiator and ensemble patch layering, installed on Windows.",
+      "stars_today": 0,
+      "total_stars": 780,
+      "forks": 0,
+      "created_at": "2026-12-14T00:11:46Z",
+      "pushed_at": "2026-12-31T00:24:39Z",
+      "topics": [
+        "audio",
+        "audio-imperia",
+        "audio-imperia-areia-review",
+        "audio-imperia-decimator-tutorial",
+        "audio-imperia-jaeger-2026",
+        "audio-imperia-nucleus-2026",
+        "audio-imperia-nucleus-aax",
+        "audio-imperia-nucleus-demo",
+        "audio-imperia-nucleus-mastering",
+        "audio-imperia-nucleus-mixing",
+        "audio-imperia-nucleus-pro",
+        "audio-imperia-nucleus-review",
+        "audio-imperia-nucleus-tutorial",
+        "audio-imperia-nucleus-vst",
+        "imperia-nucleus",
+        "midi",
+        "music",
+        "pro-tools-audio",
+        "sampler",
+        "vst"
+      ],
+      "sources": [
+        "search:topic-audio"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 17,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 299
+    },
+    {
+      "full_name": "OutThisLife/azeroth-survivors-re",
+      "url": "https://github.com/OutThisLife/azeroth-survivors-re",
+      "description": "A survivors roguelite running on a from-scratch World of Warcraft 1.12.1 client engine (Rust + Bevy).",
+      "stars_today": 0,
+      "total_stars": 713,
+      "forks": 273,
+      "created_at": "2026-10-13T03:23:38Z",
+      "pushed_at": "2026-10-26T16:00:38Z",
+      "topics": [
+        "bevy",
+        "game",
+        "rust",
+        "survivors",
+        "webassembly",
+        "wow"
+      ],
+      "sources": [
+        "search:topic-game"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 79,
+      "push_age_days": 65,
+      "tier": "new_direction",
+      "fun_score": 299
+    },
+    {
+      "full_name": "openfugaku/openfugaku-tools",
+      "url": "https://github.com/openfugaku/openfugaku-tools",
+      "description": "Fujifilm camera modification tools. DO NOT FLASH CUSTOM FIRMWARE TO YOUR CAMERA WITHOUT DUAL BOOTING FIRST",
+      "stars_today": 0,
+      "total_stars": 655,
+      "forks": 196,
+      "created_at": "2026-10-15T16:34:15Z",
+      "pushed_at": "2026-12-31T08:18:15Z",
+      "topics": [
+        "ai-slop",
+        "emulator",
+        "fujifilm",
+        "usb"
+      ],
+      "sources": [
+        "search:topic-emulator"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 76,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 299
+    },
+    {
+      "full_name": "ilhamnikitin/waves-de-esser",
+      "url": "https://github.com/ilhamnikitin/waves-de-esser",
+      "description": "For mixing engineers, Waves DE Esser is the Windows plugin that de-esses vocals and removes sibilance with a threshold-driven detection circuit.",
+      "stars_today": 0,
+      "total_stars": 566,
+      "forks": 0,
+      "created_at": "2026-12-22T23:38:31Z",
+      "pushed_at": "2026-12-31T00:23:58Z",
+      "topics": [
+        "audio",
+        "beginner-waves-de-esser",
+        "cryptography",
+        "de-esser",
+        "graphics",
+        "mastering-plugins",
+        "music",
+        "smart-contracts",
+        "sound-waves",
+        "wave",
+        "waves-audio-windows-setup-2026",
+        "waves-de",
+        "waves-de-esser-basics",
+        "waves-de-esser-course",
+        "waves-de-esser-tutorial",
+        "waves-latest",
+        "waveshare",
+        "web-audio",
+        "wuthering-waves",
+        "wuthering-waves-hack"
+      ],
+      "sources": [
+        "search:topic-graphics"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "图形/渲染",
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 8,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 299
+    },
+    {
+      "full_name": "LegoFighter/pixelart-studio-engine",
+      "url": "https://github.com/LegoFighter/pixelart-studio-engine",
+      "description": "Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for Linux, Windows and the web.",
+      "stars_today": 0,
+      "total_stars": 219,
+      "forks": 25,
+      "created_at": "2026-12-25T11:59:33Z",
+      "pushed_at": "2026-12-30T12:04:13Z",
+      "topics": [
+        "game-engine",
+        "gamedev",
+        "lua",
+        "mcp",
+        "pixel-art",
+        "rust",
+        "wasm"
+      ],
+      "sources": [
+        "search:topic-wasm"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 5,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 299
+    },
+    {
+      "full_name": "dyno-lang/dyno",
+      "url": "https://github.com/dyno-lang/dyno",
+      "description": "A programming language for robots. Catches dangerous mistakes before a motor turns.",
+      "stars_today": 0,
+      "total_stars": 173,
+      "forks": 90,
+      "created_at": "2026-12-24T13:57:27Z",
+      "pushed_at": "2026-12-27T15:09:21Z",
+      "topics": [
+        "compiler",
+        "embedded",
+        "programming-language",
+        "robotics",
+        "units-of-measure"
+      ],
+      "sources": [
+        "search:topic-embedded"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "编译器/语言",
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 6,
+      "push_age_days": 3,
+      "tier": "new_direction",
+      "fun_score": 299
+    },
+    {
+      "full_name": "BludosG/Rustudio-Android",
+      "url": "https://github.com/BludosG/Rustudio-Android",
+      "description": "Roblox studio made from scratch in rust",
+      "stars_today": 0,
+      "total_stars": 133,
+      "forks": 76,
+      "created_at": "2026-11-24T14:58:04Z",
+      "pushed_at": "2026-12-15T06:42:01Z",
+      "topics": [
+        "android",
+        "engine",
+        "game",
+        "game-engine",
+        "lua",
+        "mobile-app",
+        "roblox",
+        "roblox-studio-latest-version",
+        "rust",
+        "studio"
+      ],
+      "sources": [
+        "search:topic-game"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新范式/实验",
+        "游戏/引擎"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 36,
+      "push_age_days": 16,
+      "tier": "new_direction",
+      "fun_score": 299
+    },
+    {
+      "full_name": "KakiGit/Termagotchi",
+      "url": "https://github.com/KakiGit/Termagotchi",
+      "description": "",
+      "stars_today": 0,
+      "total_stars": 108,
+      "forks": 3,
+      "created_at": "2026-12-17T19:36:36Z",
+      "pushed_at": "2026-12-29T20:43:13Z",
+      "topics": [
+        "3d",
+        "cli-game",
+        "game",
+        "pixel-art",
+        "rust",
+        "tamagotchi",
+        "tamagotchi-game",
+        "termforge",
+        "terminal",
+        "terminal-app",
+        "terminal-game",
+        "tui",
+        "virtual-pet"
+      ],
+      "sources": [
+        "search:topic-game"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "终端/TUI"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 13,
+      "push_age_days": 1,
+      "tier": "new_direction",
+      "fun_score": 299
+    },
+    {
+      "full_name": "ampstaffbarrow83/panda3d-game-engine",
+      "url": "https://github.com/ampstaffbarrow83/panda3d-game-engine",
+      "description": "Panda3D is an open-source 3D game engine and rendering framework written in C++ with native Python bindings for rapid prototyping and cross-platform deployment. Developers and researchers use it to build 3D games, simulations, and visualizations with built-in support for physics, shaders, audio, and asset pipelines.",
+      "stars_today": 0,
+      "total_stars": 86,
+      "forks": 0,
+      "created_at": "2026-12-27T17:49:36Z",
+      "pushed_at": "2026-12-31T02:23:35Z",
+      "topics": [
+        "c-plus-plus",
+        "cross-platform",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "glsl",
+        "godot",
+        "graphics",
+        "multi-platform",
+        "open-source",
+        "opengl",
+        "panda3d",
+        "panda3d-game-engine",
+        "python",
+        "shader",
+        "shaders",
+        "unity",
+        "unity3d",
+        "vulkan",
+        "webgl"
+      ],
+      "sources": [
+        "search:topic-graphics"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎",
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 3,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 286
+    },
+    {
+      "full_name": "Joseluk/bgpu",
+      "url": "https://github.com/Joseluk/bgpu",
+      "description": "A cross-platform, safe, pure-Blood graphics API.",
+      "stars_today": 0,
+      "total_stars": 76,
+      "forks": 11,
+      "created_at": "2026-12-22T06:27:14Z",
+      "pushed_at": "2026-12-31T06:37:29Z",
+      "topics": [
+        "blood",
+        "gpu",
+        "graphics",
+        "shader-compiler",
+        "webgpu",
+        "wgpu",
+        "wgsl"
+      ],
+      "sources": [
+        "search:topic-graphics"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "图形/渲染",
+        "编译器/语言"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 9,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 276
+    },
+    {
+      "full_name": "opencodepers/Stream",
+      "url": "https://github.com/opencodepers/Stream",
+      "description": "Stream: a free, open-source Houdini-style procedural 3D editor in Rust. Node graphs, simulation, VEX-style scripting and USD.",
+      "stars_today": 0,
+      "total_stars": 31,
+      "forks": 3,
+      "created_at": "2026-12-05T17:00:42Z",
+      "pushed_at": "2026-12-30T21:11:16Z",
+      "topics": [
+        "3d",
+        "desktop-app",
+        "egui",
+        "graphics",
+        "modeling",
+        "procedural",
+        "rust",
+        "sop",
+        "wgpu"
+      ],
+      "sources": [
+        "search:topic-graphics"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "图形/渲染",
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 25,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 231
+    },
+    {
+      "full_name": "bradbrok/destruct-o-vision",
+      "url": "https://github.com/bradbrok/destruct-o-vision",
+      "description": "A modular video synthesizer that emulates analog video: patch oscillators, VCRs and CRTs like VCV Rack. Rust + wgpu, with community WGSL modules and SVG panels.",
+      "stars_today": 0,
+      "total_stars": 13,
+      "forks": 1,
+      "created_at": "2026-10-21T23:58:22Z",
+      "pushed_at": "2026-12-16T05:11:04Z",
+      "topics": [
+        "analog-video",
+        "creative-coding",
+        "crt",
+        "glitch-art",
+        "modular-synthesizer",
+        "rust",
+        "vhs",
+        "video-synthesis",
+        "wgpu",
+        "wgsl"
+      ],
+      "sources": [
+        "search:topic-creative-coding"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "图形/渲染",
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 70,
+      "push_age_days": 15,
+      "tier": "new_direction",
+      "fun_score": 213
+    },
+    {
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "stars_today": 1170,
+      "total_stars": 6607,
+      "forks": 490,
+      "created_at": null,
+      "pushed_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": null,
+      "push_age_days": null,
+      "tier": "new_direction",
+      "fun_score": 1270
+    },
+    {
+      "full_name": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "stars_today": 248,
+      "total_stars": 8606,
+      "forks": 359,
+      "created_at": null,
+      "pushed_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": null,
+      "push_age_days": null,
+      "tier": "new_direction",
+      "fun_score": 348
+    },
+    {
+      "full_name": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "stars_today": 131,
+      "total_stars": 6100,
+      "forks": 538,
+      "created_at": null,
+      "pushed_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "终端/TUI"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": null,
+      "push_age_days": null,
+      "tier": "new_direction",
+      "fun_score": 231
+    },
+    {
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars_today": 0,
+      "total_stars": 45887,
+      "forks": 1454,
+      "created_at": "2026-10-12T12:11:07Z",
+      "pushed_at": "2026-12-31T05:22:45Z",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新奇交互/桌面"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 79,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "Koimsurai/Arke",
+      "url": "https://github.com/Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars_today": 0,
+      "total_stars": 33300,
+      "forks": 1273,
+      "created_at": "2026-11-08T17:57:47Z",
+      "pushed_at": "2026-12-31T04:33:49Z",
+      "topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新奇交互/桌面"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 52,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "stars_today": 0,
+      "total_stars": 28462,
+      "forks": 2290,
+      "created_at": "2026-10-29T01:25:19Z",
+      "pushed_at": "2026-12-31T07:37:01Z",
+      "topics": [
+        "bittorrent-client",
+        "debrid",
+        "download-accelerator",
+        "download-manager",
+        "downloadmanager",
+        "egui",
+        "file-downloader",
+        "gallery-dl",
+        "idm",
+        "idm-alternative",
+        "internet-download-manager",
+        "m3u8-downloader",
+        "magnet",
+        "playlist-downloader",
+        "real-debrid",
+        "rust",
+        "torrent-client",
+        "video-downloader",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新范式/实验"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 63,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "gelenmedya/rustyfiles",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "stars_today": 0,
+      "total_stars": 27886,
+      "forks": 1713,
+      "created_at": "2026-11-07T19:58:59Z",
+      "pushed_at": "2026-12-31T08:38:16Z",
+      "topics": [
+        "archive-manager",
+        "desktop-app",
+        "dual-pane",
+        "explorer-alternative",
+        "file-browser",
+        "file-explorer",
+        "file-manager",
+        "fluent-design",
+        "gpu-accelerated",
+        "gpui",
+        "macos",
+        "mica",
+        "productivity",
+        "quick-look",
+        "rust",
+        "rust-gui",
+        "tabs",
+        "windows",
+        "windows-11",
+        "windows-explorer"
+      ],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "新奇交互/桌面"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 53,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "tangency-labs/solidcraft",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
+      "stars_today": 0,
+      "total_stars": 23785,
+      "forks": 3532,
+      "created_at": "2026-10-07T18:57:48Z",
+      "pushed_at": "2026-12-31T09:01:49Z",
+      "topics": [
+        "parametric-cad",
+        "brep",
+        "rust",
+        "wasm",
+        "3d-modeling",
+        "egui",
+        "step",
+        "mcp",
+        "cad"
+      ],
+      "sources": [
+        "search:new-stars",
+        "search:topic-wasm"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 84,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "crmne/spotifast",
+      "url": "https://github.com/crmne/spotifast",
+      "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
+      "stars_today": 0,
+      "total_stars": 13002,
+      "forks": 875,
+      "created_at": "2026-08-27T12:46:32Z",
+      "pushed_at": "2026-12-31T00:54:56Z",
+      "topics": [
+        "audio",
+        "cross-platform",
+        "desktop-app",
+        "egui",
+        "gui",
+        "librespot",
+        "linux",
+        "macos",
+        "mpris",
+        "music",
+        "music-player",
+        "rust",
+        "spotify",
+        "spotify-client",
+        "spotify-connect",
+        "windows"
+      ],
+      "sources": [
+        "search:topic-audio"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 125,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "indexable-inc/blaze",
+      "url": "https://github.com/indexable-inc/blaze",
+      "description": "A programming system for machines that write code. Backed by Y Combinator (F26).",
+      "stars_today": 0,
+      "total_stars": 3520,
+      "forks": 147,
+      "created_at": "2026-10-19T23:31:09Z",
+      "pushed_at": "2026-12-31T09:00:46Z",
+      "topics": [
+        "cargo",
+        "compiler",
+        "developer-tools",
+        "hot-reload",
+        "incremental-compilation",
+        "jit",
+        "live-coding",
+        "rust"
+      ],
+      "sources": [
+        "search:topic-compiler"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "编译器/语言"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 72,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "stars_today": 0,
+      "total_stars": 3118,
+      "forks": 74,
+      "created_at": "2026-11-26T17:00:03Z",
+      "pushed_at": "2026-12-30T17:14:23Z",
+      "topics": [
+        "cli",
+        "downloader",
+        "file-transfer",
+        "mtproto",
+        "ratatui",
+        "resumable-download",
+        "rust",
+        "tdl",
+        "telegram",
+        "telegram-downloader",
+        "telegram-export",
+        "telegram-uploader",
+        "tui",
+        "uploader"
+      ],
+      "sources": [
+        "search:topic-tui"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "终端/TUI"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 34,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "UCSLabs/mailcraft",
+      "url": "https://github.com/UCSLabs/mailcraft",
+      "description": "MailCraft: an open-source, clean-room mail, calendar and contacts program in pure Rust, for Microsoft 365, Outlook.com and IMAP. Public beta.",
+      "stars_today": 0,
+      "total_stars": 1419,
+      "forks": 353,
+      "created_at": "2026-10-12T21:30:57Z",
+      "pushed_at": "2026-12-30T21:59:54Z",
+      "topics": [
+        "calendar",
+        "egui",
+        "email-client",
+        "imap",
+        "mcp",
+        "microsoft-graph",
+        "outlook",
+        "rust",
+        "smtp",
+        "wasm"
+      ],
+      "sources": [
+        "search:topic-wasm"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 79,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "mizorewww/gdirect",
+      "url": "https://github.com/mizorewww/gdirect",
+      "description": "Direct, resumable Google Drive terminal browser, desktop client, and rclone mount without a transfer proxy.",
+      "stars_today": 0,
+      "total_stars": 871,
+      "forks": 70,
+      "created_at": "2026-10-25T05:52:22Z",
+      "pushed_at": "2026-12-28T23:02:21Z",
+      "topics": [
+        "aria2",
+        "downloader",
+        "google-drive",
+        "rclone",
+        "rust",
+        "tui"
+      ],
+      "sources": [
+        "search:topic-tui"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "终端/TUI"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 67,
+      "push_age_days": 2,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "ruby-gomes/waves-greg-wells-pianocentric",
+      "url": "https://github.com/ruby-gomes/waves-greg-wells-pianocentric",
+      "description": "Waves Greg Wells Pianocentric delivers the producer's piano-focused instrument collection for Windows users, built around mix-ready grand piano tones and a streamlined recording workflow.",
+      "stars_today": 0,
+      "total_stars": 784,
+      "forks": 0,
+      "created_at": "2026-12-14T00:37:22Z",
+      "pushed_at": "2026-12-31T00:24:59Z",
+      "topics": [
+        "audio",
+        "greg-wells",
+        "music",
+        "sound-waves",
+        "waves",
+        "waves-greg",
+        "waves-greg-wells-pianocentric",
+        "waves-greg-wells-pianocentric-au",
+        "waves-greg-wells-pianocentric-basics",
+        "waves-greg-wells-pianocentric-beginner-guide",
+        "waves-greg-wells-pianocentric-course",
+        "waves-greg-wells-pianocentric-install",
+        "waves-greg-wells-pianocentric-review",
+        "waves-greg-wells-pianocentric-sound-design",
+        "waves-greg-wells-pianocentric-tutorial",
+        "waveshare",
+        "web-audio",
+        "wells-pianocentric",
+        "wuthering-waves",
+        "wuthering-waves-hack"
+      ],
+      "sources": [
+        "search:topic-audio"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 17,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "Moralesdylan2001/baby-audio-magic-dice",
+      "url": "https://github.com/Moralesdylan2001/baby-audio-magic-dice",
+      "description": "Baby Audio Magic Dice turns random parameter rolls into usable synth and effect variations for Windows producers, with one-click re-rolls and a saveable history of generated patches.",
+      "stars_today": 0,
+      "total_stars": 778,
+      "forks": 0,
+      "created_at": "2026-12-14T00:30:39Z",
+      "pushed_at": "2026-12-31T00:22:54Z",
+      "topics": [
+        "2026-baby-audio",
+        "android",
+        "audio",
+        "audio-engine",
+        "audio-magic",
+        "audio-mixing",
+        "audio-synthesis",
+        "audio-tools",
+        "baby",
+        "baby-audio",
+        "baby-audio-magic-dice",
+        "baby-audio-magic-dice-basics",
+        "baby-audio-magic-dice-beginner-guide",
+        "baby-audio-magic-dice-course",
+        "baby-audio-magic-dice-for-beginners",
+        "baby-audio-magic-dice-review",
+        "baby-audio-magic-dice-tutorial",
+        "linux",
+        "magic",
+        "pro-tools-audio"
+      ],
+      "sources": [
+        "search:topic-audio"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 17,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "sanchezjatin/denise-audio-perfect-plate-x",
+      "url": "https://github.com/sanchezjatin/denise-audio-perfect-plate-x",
+      "description": "Denise Audio Perfect Plate X is a plate reverb plugin that adds smooth, dense ambience to vocals and instruments in a Windows DAW.",
+      "stars_today": 0,
+      "total_stars": 775,
+      "forks": 0,
+      "created_at": "2026-12-14T00:19:41Z",
+      "pushed_at": "2026-12-31T00:24:59Z",
+      "topics": [
+        "audio",
+        "audio-dsp",
+        "audio-effect",
+        "audio-engine",
+        "audio-mixing",
+        "audio-synthesis",
+        "audio-tools",
+        "audio-unit",
+        "denise-audio-perfect-plate-x",
+        "denise-audio-perfect-plate-x-aax",
+        "denise-audio-perfect-plate-x-au",
+        "denise-audio-perfect-plate-x-mixing",
+        "denise-audio-perfect-plate-x-plugin",
+        "denise-audio-perfect-plate-x-vst",
+        "denise-audio-perfect-plate-x-vst3",
+        "denise-audio-the-king",
+        "denise-audio-the-king-vst3",
+        "plate",
+        "pro-audio",
+        "pro-tools-audio"
+      ],
+      "sources": [
+        "search:topic-audio"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "创意/音视频"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 17,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "Hub3lov/synopsys-ic-compiler-ii",
+      "url": "https://github.com/Hub3lov/synopsys-ic-compiler-ii",
+      "description": "Synopsys IC Compiler II is Synopsys's physical design and implementation platform for Windows-based chip design teams, with place-and-route and signoff-driven optimization.",
+      "stars_today": 0,
+      "total_stars": 763,
+      "forks": 0,
+      "created_at": "2026-12-13T02:48:19Z",
+      "pushed_at": "2026-12-31T00:22:47Z",
+      "topics": [
+        "compiler",
+        "compiler-ii",
+        "developer-productivity",
+        "ic-compiler",
+        "ide",
+        "programming",
+        "synopsys",
+        "synopsys-ic",
+        "synopsys-ic-compiler-ii",
+        "synopsys-ic-compiler-ii-beginner-guide",
+        "synopsys-ic-compiler-ii-demo",
+        "synopsys-ic-compiler-ii-desktop",
+        "synopsys-ic-compiler-ii-for-beginners",
+        "synopsys-ic-compiler-ii-pc",
+        "synopsys-ic-compiler-ii-portable",
+        "synopsys-ic-compiler-ii-pro",
+        "synopsys-ic-compiler-ii-review",
+        "synopsys-ic-compiler-ii-tutorial",
+        "synopsys-ic-compiler-ii-windows",
+        "synopsys-ic-compiler-ii-windows-11"
+      ],
+      "sources": [
+        "search:topic-compiler"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "编译器/语言"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 18,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "LuckyHead11/ViceLauncher",
+      "url": "https://github.com/LuckyHead11/ViceLauncher",
+      "description": "A fast, stable launcher for GTA PC ports, made in Rust. Install, update and play them on Windows, Linux and Steam Deck, with mods, saves, controllers and session reports. Contains no game files.",
+      "stars_today": 0,
+      "total_stars": 705,
+      "forks": 16,
+      "created_at": "2026-11-28T17:12:27Z",
+      "pushed_at": "2026-12-31T06:33:24Z",
+      "topics": [
+        "emulator",
+        "gta6-reverse-engineering",
+        "launcher",
+        "rust"
+      ],
+      "sources": [
+        "search:topic-emulator"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 32,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "qu8n/mddog",
+      "url": "https://github.com/qu8n/mddog",
+      "description": "Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math",
+      "stars_today": 0,
+      "total_stars": 705,
+      "forks": 33,
+      "created_at": "2026-10-24T19:14:31Z",
+      "pushed_at": "2026-12-30T20:18:06Z",
+      "topics": [
+        "cli",
+        "herdr",
+        "markdown",
+        "markdown-preview",
+        "markdown-viewer",
+        "rex",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "sources": [
+        "search:topic-tui"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "终端/TUI"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 67,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "nabilfoster1/anchor-browser",
+      "url": "https://github.com/nabilfoster1/anchor-browser",
+      "description": "Anchor Browser is a cloud browser that gives AI agents controlled access to web pages for automated browsing and data tasks.",
+      "stars_today": 0,
+      "total_stars": 581,
+      "forks": 0,
+      "created_at": "2026-12-22T22:44:39Z",
+      "pushed_at": "2026-12-31T00:24:27Z",
+      "topics": [
+        "anchor",
+        "anchor-browser",
+        "anchor-browser-desktop",
+        "anchor-browser-pc",
+        "anchor-browser-plugin",
+        "anchor-browser-pro",
+        "anchor-browser-review",
+        "anchor-browser-setup",
+        "anchor-browser-tutorial",
+        "anchor-browser-windows",
+        "anchor-browser-windows-11",
+        "anchor-framework",
+        "android",
+        "document-comparison",
+        "object-detection",
+        "self-hosted",
+        "solana",
+        "visual-anchors",
+        "wallet",
+        "wasm"
+      ],
+      "sources": [
+        "search:topic-wasm"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 8,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "wie-project/kakehashi",
+      "url": "https://github.com/wie-project/kakehashi",
+      "description": "Userspace macOS translation layer for Linux ARM64",
+      "stars_today": 0,
+      "total_stars": 454,
+      "forks": 10,
+      "created_at": "2026-07-24T17:03:42Z",
+      "pushed_at": "2026-12-21T05:02:05Z",
+      "topics": [
+        "darling",
+        "emulator",
+        "hypercall",
+        "linux",
+        "macho",
+        "macos",
+        "rust",
+        "syscall"
+      ],
+      "sources": [
+        "search:topic-emulator"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 159,
+      "push_age_days": 10,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "jordond/dfdu",
+      "url": "https://github.com/jordond/dfdu",
+      "description": "A fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations.",
+      "stars_today": 0,
+      "total_stars": 436,
+      "forks": 15,
+      "created_at": "2026-10-26T16:59:19Z",
+      "pushed_at": "2026-12-30T02:01:18Z",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "disk-cleanup",
+        "disk-space",
+        "disk-usage",
+        "du",
+        "duplicate-files",
+        "file-manager",
+        "linux",
+        "macos",
+        "ncdu",
+        "rust",
+        "rust-cli",
+        "ssh",
+        "storage-analyzer",
+        "terminal",
+        "treemap",
+        "tui",
+        "windows"
+      ],
+      "sources": [
+        "search:topic-tui"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "终端/TUI"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 65,
+      "push_age_days": 1,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "ftooling/fcode",
+      "url": "https://github.com/ftooling/fcode",
+      "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, OS sandboxes, MCP/ACP, and /swarm.",
+      "stars_today": 0,
+      "total_stars": 362,
+      "forks": 15,
+      "created_at": "2026-12-17T20:32:54Z",
+      "pushed_at": "2026-12-31T08:37:22Z",
+      "topics": [
+        "acp",
+        "agent-client-protocol",
+        "ai-agent",
+        "byok",
+        "cli",
+        "coding-agent",
+        "developer-tools",
+        "landlock",
+        "llm",
+        "local-first",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent",
+        "ollama",
+        "ratatui",
+        "rust",
+        "sandbox",
+        "sqlite",
+        "tauri",
+        "tui"
+      ],
+      "sources": [
+        "search:topic-tui"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "终端/TUI"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 13,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "vx-lang/Vx",
+      "url": "https://github.com/vx-lang/Vx",
+      "description": "Vx: one language, every chip.",
+      "stars_today": 0,
+      "total_stars": 361,
+      "forks": 51,
+      "created_at": "2026-09-09T04:05:21Z",
+      "pushed_at": "2026-12-31T05:30:25Z",
+      "topics": [
+        "compiler",
+        "heterogeneous-computing",
+        "llvm",
+        "mlir",
+        "programming-language",
+        "rust-lang",
+        "systems-programming"
+      ],
+      "sources": [
+        "search:topic-compiler"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "编译器/语言"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 113,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "nilres/OpenECraft",
+      "url": "https://github.com/nilres/OpenECraft",
+      "description": "Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web",
+      "stars_today": 0,
+      "total_stars": 320,
+      "forks": 64,
+      "created_at": "2026-10-19T18:37:34Z",
+      "pushed_at": "2026-12-31T08:30:29Z",
+      "topics": [
+        "3d",
+        "cad",
+        "cae",
+        "control-panel",
+        "ecad",
+        "egui",
+        "electrical-cad",
+        "electrical-engineering",
+        "eplan",
+        "iec-60617",
+        "industrial-automation",
+        "mcp",
+        "mcp-server",
+        "panel-layout",
+        "plc",
+        "rust",
+        "schematic",
+        "schematic-editor",
+        "wasm",
+        "wiring-diagram"
+      ],
+      "sources": [
+        "search:topic-wasm"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "WASM/模拟"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 72,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "PaulCombal/mw2-recompiled",
+      "url": "https://github.com/PaulCombal/mw2-recompiled",
+      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+      "stars_today": 0,
+      "total_stars": 257,
+      "forks": 48,
+      "created_at": "2026-09-26T15:23:06Z",
+      "pushed_at": "2026-12-30T01:31:28Z",
+      "topics": [
+        "call-of-duty",
+        "game",
+        "recompilation"
+      ],
+      "sources": [
+        "search:topic-game"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 95,
+      "push_age_days": 1,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "vjeux/slean",
+      "url": "https://github.com/vjeux/slean",
+      "description": "A faster, drop-in Lean 4 toolchain across every version — it just works.",
+      "stars_today": 0,
+      "total_stars": 200,
+      "forks": 9,
+      "created_at": "2026-12-08T06:51:51Z",
+      "pushed_at": "2026-12-31T08:56:04Z",
+      "topics": [
+        "compiler",
+        "formal-verification",
+        "lean4",
+        "rust",
+        "theorem-proving"
+      ],
+      "sources": [
+        "search:topic-compiler"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "编译器/语言"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 23,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "expo/ibex",
+      "url": "https://github.com/expo/ibex",
+      "description": "JIT-less TypeScript VM where Rust and TypeScript share data directly. Fast. Petite. CapSec.",
+      "stars_today": 0,
+      "total_stars": 188,
+      "forks": 13,
+      "created_at": "2026-12-02T08:13:48Z",
+      "pushed_at": "2026-12-30T19:28:12Z",
+      "topics": [
+        "capsec",
+        "embedded",
+        "javascript",
+        "js",
+        "rust",
+        "ts",
+        "typescript",
+        "vm"
+      ],
+      "sources": [
+        "search:topic-embedded"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 29,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "The-Istasha/memguard-rs",
+      "url": "https://github.com/The-Istasha/memguard-rs",
+      "description": "Secure memory handling primitives for Rust — zeroization on drop, mlock-protected regions, constant-time comparison, and compile-time enforced memory safety boundaries",
+      "stars_today": 0,
+      "total_stars": 121,
+      "forks": 2,
+      "created_at": "2026-07-13T21:08:48Z",
+      "pushed_at": "2026-10-07T08:10:54Z",
+      "topics": [
+        "constant-time",
+        "crypto",
+        "cryptography",
+        "embedded",
+        "memory-management",
+        "memory-safety",
+        "mlock",
+        "no-std",
+        "rust",
+        "secret",
+        "secure-memory",
+        "security",
+        "side-channel",
+        "zeroize"
+      ],
+      "sources": [
+        "search:topic-embedded"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 170,
+      "push_age_days": 85,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "Ali-Marandi/RustTextAdventure",
+      "url": "https://github.com/Ali-Marandi/RustTextAdventure",
+      "description": "A professional and creative text-based adventure game in Rust, showcasing memory safety and idiomatic patterns.",
+      "stars_today": 0,
+      "total_stars": 112,
+      "forks": 0,
+      "created_at": "2026-07-31T19:09:09Z",
+      "pushed_at": "2026-09-01T01:38:18Z",
+      "topics": [
+        "cli-game",
+        "creative-coding",
+        "game-development",
+        "interactive-fiction",
+        "open-source-game",
+        "rust",
+        "rustlang",
+        "systems-programming",
+        "text-adventure"
+      ],
+      "sources": [
+        "search:topic-creative-coding"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "游戏/引擎"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 152,
+      "push_age_days": 121,
+      "tier": "new_direction",
+      "fun_score": 199
+    },
+    {
+      "full_name": "georgewoodall82/lv-studio",
+      "url": "https://github.com/georgewoodall82/lv-studio",
+      "description": "Visual UI designer for LVGL 9 in Rust: real-LVGL preview, C export for LVGL 9.0-9.6, MCP server for AI agents",
+      "stars_today": 0,
+      "total_stars": 91,
+      "forks": 3,
+      "created_at": "2026-12-06T18:18:58Z",
+      "pushed_at": "2026-12-26T23:19:33Z",
+      "topics": [
+        "egui",
+        "embedded",
+        "gui",
+        "lvgl",
+        "mcp",
+        "rust",
+        "ui-designer"
+      ],
+      "sources": [
+        "search:topic-embedded"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 24,
+      "push_age_days": 4,
+      "tier": "new_direction",
+      "fun_score": 191
+    },
+    {
+      "full_name": "TheUnkn0wnC0DE/ESP32-OS",
+      "url": "https://github.com/TheUnkn0wnC0DE/ESP32-OS",
+      "description": "KolibriOS-compatible operating system running natively on the ESP32-P4. Touch only, Wi-Fi 6, browser with JavaScript.",
+      "stars_today": 0,
+      "total_stars": 87,
+      "forks": 12,
+      "created_at": "2026-11-22T15:34:26Z",
+      "pushed_at": "2026-12-30T18:41:05Z",
+      "topics": [
+        "doom",
+        "embedded",
+        "embedded-rust",
+        "esp-idf",
+        "esp32",
+        "esp32-p4",
+        "hobby-os",
+        "kolibrios",
+        "netsurf",
+        "operating-system",
+        "osdev",
+        "quake",
+        "risc-v",
+        "riscv",
+        "rust",
+        "touchscreen",
+        "web-browser"
+      ],
+      "sources": [
+        "search:topic-embedded"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 38,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 187
+    },
+    {
+      "full_name": "pphothidaen/homeshield",
+      "url": "https://github.com/pphothidaen/homeshield",
+      "description": "Network-wide Rust DNS adblock, anti-scam firewall & Smart TV/IoT ADB debloater inside home ISP routers (< 408 kB VmRSS RAM, 29 live feeds incl. Thai/SEA, 97% TurtleCute score).",
+      "stars_today": 0,
+      "total_stars": 79,
+      "forks": 9,
+      "created_at": "2026-11-24T19:42:32Z",
+      "pushed_at": "2026-12-23T17:15:49Z",
+      "topics": [
+        "adb",
+        "adblock",
+        "android-tv",
+        "anti-scam",
+        "bloatware-removal",
+        "debloat",
+        "dns-sinkhole",
+        "dnsmasq",
+        "embedded",
+        "google-tv",
+        "huawei",
+        "network-security",
+        "openwrt",
+        "pihole-alternative",
+        "privacy",
+        "router",
+        "rust",
+        "smart-tv",
+        "tp-link",
+        "zte"
+      ],
+      "sources": [
+        "search:topic-embedded"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "系统/底层"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 36,
+      "push_age_days": 7,
+      "tier": "new_direction",
+      "fun_score": 179
+    },
+    {
+      "full_name": "alexanderalber/penumbra",
+      "url": "https://github.com/alexanderalber/penumbra",
+      "description": "Open-source TouchDesigner alternative in Rust: node-based live visuals, projection mapping onto real objects, camera and blob tracking, sound/DMX/OSC. Scriptable by AI agents over MCP.",
+      "stars_today": 0,
+      "total_stars": 37,
+      "forks": 5,
+      "created_at": "2026-10-12T13:05:20Z",
+      "pushed_at": "2026-12-30T19:06:31Z",
+      "topics": [
+        "blob-tracking",
+        "creative-coding",
+        "dmx",
+        "egui",
+        "generative-art",
+        "installation-art",
+        "live-visuals",
+        "mcp",
+        "node-editor",
+        "osc",
+        "projection-mapping",
+        "real-time-graphics",
+        "rust",
+        "structured-light",
+        "touchdesigner",
+        "touchdesigner-alternative",
+        "visual-programming",
+        "vj",
+        "vjing",
+        "wgpu"
+      ],
+      "sources": [
+        "search:topic-creative-coding"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 79,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 137
+    },
+    {
+      "full_name": "opencodepers/grove",
+      "url": "https://github.com/opencodepers/grove",
+      "description": "Grove: a free, open-source procedural tree and plant generator in Rust, with a node based growth system.",
+      "stars_today": 0,
+      "total_stars": 19,
+      "forks": 0,
+      "created_at": "2026-12-12T13:17:49Z",
+      "pushed_at": "2026-12-31T08:49:36Z",
+      "topics": [
+        "3d",
+        "egui",
+        "graphics",
+        "plants",
+        "procedural-generation",
+        "rust",
+        "trees",
+        "wgpu"
+      ],
+      "sources": [
+        "search:topic-graphics"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [
+        "图形/渲染"
+      ],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": true,
+      "age_days": 18,
+      "push_age_days": 0,
+      "tier": "new_direction",
+      "fun_score": 119
+    },
+    {
+      "full_name": "DayuanJiang/PecoFence",
+      "url": "https://github.com/DayuanJiang/PecoFence",
+      "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
+      "stars_today": 117,
+      "total_stars": 2691,
+      "forks": 159,
+      "created_at": null,
+      "pushed_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [
+        "\\balternative\\s+(?:to|for)\\b",
+        "\\bstardock\\s+fences\\b",
+        "\\bfences\\s+alternative\\b"
+      ],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": true,
+      "is_exploration": false,
+      "age_days": null,
+      "push_age_days": null,
+      "tier": "mimic_hot",
+      "fun_score": 117
+    },
+    {
+      "full_name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "stars_today": 0,
+      "total_stars": 42815,
+      "forks": 3289,
+      "created_at": "2026-12-02T18:09:07Z",
+      "pushed_at": "2026-12-29T09:22:53Z",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [
+        "\\balternative\\s+(?:to|for)\\b"
+      ],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": true,
+      "is_exploration": false,
+      "age_days": 28,
+      "push_age_days": 1,
+      "tier": "mimic_hot",
+      "fun_score": 99
+    },
+    {
+      "full_name": "yungSNAT/reformed-agent",
+      "url": "https://github.com/yungSNAT/reformed-agent",
+      "description": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
+      "stars_today": 0,
+      "total_stars": 2299,
+      "forks": 276,
+      "created_at": "2026-11-09T10:47:38Z",
+      "pushed_at": "2026-12-31T08:29:20Z",
+      "topics": [
+        "agent-harness",
+        "agent-orchestration",
+        "agents",
+        "ai-agent",
+        "autonomous-agents",
+        "chatgpt",
+        "cli",
+        "codex",
+        "desktop-app",
+        "gemini",
+        "hermes-agent",
+        "llm",
+        "local-first",
+        "mcp",
+        "model-context-protocol",
+        "openai",
+        "rust",
+        "tui",
+        "vibe-coding",
+        "xqc"
+      ],
+      "sources": [
+        "search:topic-tui"
+      ],
+      "from_trending": false,
+      "imitation_hits": [
+        "\\bport\\s+of\\b"
+      ],
+      "exploration_tags": [
+        "终端/TUI"
+      ],
+      "negative_hits": [],
+      "is_imitation": true,
+      "is_exploration": true,
+      "age_days": 51,
+      "push_age_days": 0,
+      "tier": "mimic_hot",
+      "fun_score": 199
+    },
+    {
+      "full_name": "pingdotgg/ts-rust",
+      "url": "https://github.com/pingdotgg/ts-rust",
+      "description": "An experimental Rust port of the TypeScript 7 compiler (tsc)",
+      "stars_today": 0,
+      "total_stars": 1759,
+      "forks": 122,
+      "created_at": "2026-10-07T05:17:07Z",
+      "pushed_at": "2026-12-25T22:49:22Z",
+      "topics": [
+        "compiler",
+        "rust",
+        "tsc",
+        "typescript"
+      ],
+      "sources": [
+        "search:topic-compiler"
+      ],
+      "from_trending": false,
+      "imitation_hits": [
+        "\\bport\\s+of\\b"
+      ],
+      "exploration_tags": [
+        "新范式/实验",
+        "编译器/语言"
+      ],
+      "negative_hits": [],
+      "is_imitation": true,
+      "is_exploration": true,
+      "age_days": 85,
+      "push_age_days": 5,
+      "tier": "mimic_hot",
+      "fun_score": 299
+    },
+    {
+      "full_name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "stars_today": 1024,
+      "total_stars": 5823,
+      "forks": 2354,
+      "created_at": null,
+      "pushed_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "push_age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 1024
+    },
+    {
+      "full_name": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description": "The open-source CapCut alternative (with MCP).",
+      "stars_today": 308,
+      "total_stars": 30965,
+      "forks": 3776,
+      "created_at": null,
+      "pushed_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "push_age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 308
+    },
+    {
+      "full_name": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "stars_today": 254,
+      "total_stars": 35490,
+      "forks": 3182,
+      "created_at": null,
+      "pushed_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "push_age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 254
+    },
+    {
+      "full_name": "thtbee/nectarlink",
+      "url": "https://github.com/thtbee/nectarlink",
+      "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+      "stars_today": 144,
+      "total_stars": 11499,
+      "forks": 888,
+      "created_at": null,
+      "pushed_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "push_age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 144
+    },
+    {
+      "full_name": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "stars_today": 139,
+      "total_stars": 6146,
+      "forks": 396,
+      "created_at": null,
+      "pushed_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "push_age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 139
+    },
+    {
+      "full_name": "zerx-lab/FluxDown",
+      "url": "https://github.com/zerx-lab/FluxDown",
+      "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。",
+      "stars_today": 119,
+      "total_stars": 7245,
+      "forks": 388,
+      "created_at": null,
+      "pushed_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "push_age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 119
+    },
+    {
+      "full_name": "huanfeng/WindInput",
+      "url": "https://github.com/huanfeng/WindInput",
+      "description": "清风输入法 | 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux）",
+      "stars_today": 86,
+      "total_stars": 2278,
+      "forks": 150,
+      "created_at": null,
+      "pushed_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "push_age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 86
+    },
+    {
+      "full_name": "GyulyVGC/sniffnet",
+      "url": "https://github.com/GyulyVGC/sniffnet",
+      "description": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "stars_today": 70,
+      "total_stars": 44489,
+      "forks": 2016,
+      "created_at": null,
+      "pushed_at": null,
+      "topics": [],
+      "sources": [
+        "trending"
+      ],
+      "from_trending": true,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": null,
+      "push_age_days": null,
+      "tier": "hot_regular",
+      "fun_score": 70
+    },
+    {
+      "full_name": "storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "stars_today": 0,
+      "total_stars": 57709,
+      "forks": 11225,
+      "created_at": "2026-10-31T14:50:00Z",
+      "pushed_at": "2026-12-31T08:30:44Z",
+      "topics": [],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": 60,
+      "push_age_days": 0,
+      "tier": "hot_regular",
+      "fun_score": 99
+    },
+    {
+      "full_name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": "",
+      "stars_today": 0,
+      "total_stars": 34645,
+      "forks": 3005,
+      "created_at": "2026-12-17T15:10:54Z",
+      "pushed_at": "2026-12-17T18:59:46Z",
+      "topics": [],
+      "sources": [
+        "search:new-stars"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": 13,
+      "push_age_days": 13,
+      "tier": "hot_regular",
+      "fun_score": 99
+    },
+    {
+      "full_name": "sdkha7/waves-abbey-road-vinyl",
+      "url": "https://github.com/sdkha7/waves-abbey-road-vinyl",
+      "description": "Waves Abbey Road Vinyl is a plugin that emulates the vinyl record cutting and playback chain for adding warm analog character to mixes on Windows.",
+      "stars_today": 0,
+      "total_stars": 780,
+      "forks": 0,
+      "created_at": "2026-12-14T00:17:39Z",
+      "pushed_at": "2026-12-31T00:25:01Z",
+      "topics": [
+        "abbey-road",
+        "audio",
+        "audio-plugin",
+        "macos-waves-abbey-road",
+        "mixing",
+        "portable-waves-abbey-road",
+        "pro-tools-audio",
+        "road-vinyl",
+        "vst",
+        "waves",
+        "waves-abbey-road-desktop",
+        "waves-abbey-road-saturator-2026",
+        "waves-abbey-road-saturator-review",
+        "waves-abbey-road-saturator-tutorial",
+        "waves-abbey-road-vinyl",
+        "waves-abbey-road-vinyl-aax",
+        "waves-abbey-road-vinyl-demo",
+        "waves-abbey-road-vinyl-pc",
+        "waves-abbey-road-vinyl-tutorial",
+        "waves-complete-ultimate-free"
+      ],
+      "sources": [
+        "search:topic-audio"
+      ],
+      "from_trending": false,
+      "imitation_hits": [],
+      "exploration_tags": [],
+      "negative_hits": [],
+      "is_imitation": false,
+      "is_exploration": false,
+      "age_days": 17,
+      "push_age_days": 0,
+      "tier": "hot_regular",
+      "fun_score": 99
+    }
+  ]
+}
